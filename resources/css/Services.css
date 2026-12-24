@@ -1,0 +1,130 @@
+
+.services-section {
+    width: 100%;
+    background: #1d417c;
+    padding: 75px 25px 90px;
+}
+
+.services-container {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.services-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.services-heading h2 {
+    color: #ffffff;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.services-heading p {
+    max-width: 530px;
+    margin: 0 auto;
+    color: #e0e9f5;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    min-height: 320px;
+    background: #ffffff;
+    border-radius: 22px;
+    padding: 30px 24px 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    /* color: #32c2e5; */
+}
+
+.service-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    border: 1px solid #eeeeee;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #777777;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #244678;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #777777;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.service-card a {
+    margin-top: auto;
+    color: #244678;
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.service-card a:hover {
+    color: #32c2e5;
+}
+.service-card a span {
+    font-size: 15px;
+    margin-left: 4px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .services-section {
+        padding: 55px 18px;
+    }
+
+    .services-heading h2 {
+        font-size: 29px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .service-card {
+        min-height: 290px;
+    }
+}

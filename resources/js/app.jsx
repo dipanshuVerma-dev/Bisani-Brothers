@@ -1,0 +1,48 @@
+
+import React from 'react';
+import { createRoot } from 'react-dom/client';
+
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import Stats from './components/Stats';
+import Services from './components/Services';
+import Industries from './components/Industries';
+import Testimonials from './components/Testimonials';
+import TrustedBrands from './components/TrustedBrands';
+import BusinessOverview from './components/BusinessOverview';
+import HowWeWork from './components/HowWeWork';
+import ContactSection from './components/ContactSection';
+import TrustSection from './components/TrustSection';
+import Footer from './components/Footer';
+import ServiceDetail from './components/ServiceDetail';
+import { services } from './data/services';
+import '../css/responsive.css';
+
+function App() {
+    const currentPath = window.location.pathname.replace(/^\/+|\/+$/g, '');
+    const currentService = services.find((service) => service.slug === currentPath);
+
+    if (currentService) {
+        return <ServiceDetail service={currentService} />;
+    }
+
+    return (
+        <>
+            <Navbar />
+            <Hero />
+            <Stats />
+            <Services />
+            <Industries />
+            <Testimonials />
+            <TrustedBrands />
+            <BusinessOverview />
+            <HowWeWork />
+            <ContactSection />
+            <TrustSection />
+            <Footer />
+
+        </>
+    );
+}
+
+createRoot(document.getElementById('app')).render(<App />);

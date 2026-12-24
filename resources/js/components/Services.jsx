@@ -1,0 +1,30 @@
+import '../../css/services.css';
+import { services } from '../data/services';
+
+function Services() {
+    return (
+        <section id="our-services" className="services-section">
+            <div className="services-container">
+                <div className="services-heading">
+                    <h2>Our Services</h2>
+                    <p>End-to-end scalable solutions designed for growing businesses, built for scale, impact, and operational excellence.</p>
+                </div>
+
+                <div className="services-grid">
+                    {services.map((service) => (
+                        <article className="service-card" key={service.slug}>
+                            <div className="service-icon" aria-hidden="true">{service.icon}</div>
+                            <h3>{service.navTitle}</h3>
+                            <p>{service.description}</p>
+                            <a href={`/${service.slug}`}>
+                                {service.eyebrow} <span aria-hidden="true">→</span>
+                            </a>
+                        </article>
+                    ))}
+                </div>
+            </div>
+        </section>
+    );
+}
+
+export default Services;

@@ -1,0 +1,207 @@
+.how-we-work-section {
+    width: 100%;
+    background: #ffffff;
+    padding: 90px 25px 100px;
+}
+
+.how-we-work-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Heading */
+
+.how-we-work-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 65px;
+}
+
+.how-we-work-heading h2 {
+    color: #252d39;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.how-we-work-heading p {
+    color: #656b72;
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+/* Steps */
+
+.work-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.work-step {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Circular icon */
+
+.work-step-icon {
+    width: 110px;
+    height: 110px;
+    border: 3px solid #f1f3f5;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #999999;
+    background: #ffffff;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.08);
+
+    margin-bottom: 25px;
+
+    transition: all 0.3s ease;
+}
+
+/* Active step */
+
+.work-step.active .work-step-icon {
+    /* border: 5px solid #32c3df; */
+    /* color: #32c3df; */
+    box-shadow: none;
+}
+
+.work-step h3 {
+    font-size: 19px;
+    font-weight: 700;
+    color: #252d39;
+    margin-bottom: 12px;
+}
+
+.work-step p {
+    color: #85898e;
+    font-size: 15px;
+}
+
+/* .work-step.active h3,
+.work-step.active p {
+    color: #32c3df;
+} */
+
+/* Button */
+
+.work-button-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+}
+
+.work-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background: #32c3df;
+    color: #ffffff;
+
+    padding: 19px 42px;
+    border-radius: 50px;
+
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+
+    transition: all 0.3s ease;
+}
+
+.work-button:hover {
+    background: #20aeca;
+    transform: translateY(-3px);
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    .how-we-work-section {
+        padding: 70px 20px;
+    }
+
+    .how-we-work-heading h2 {
+        font-size: 32px;
+    }
+
+    .how-we-work-heading p {
+        font-size: 17px;
+    }
+
+    .work-steps {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 45px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .how-we-work-heading h2 {
+        font-size: 28px;
+    }
+
+    .work-steps {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 15px;
+    }
+
+    .work-step-icon {
+        width: 85px;
+        height: 85px;
+    }
+
+    .work-step-icon svg {
+        width: 28px;
+    }
+
+    .work-step h3 {
+        font-size: 16px;
+    }
+
+    .work-step p {
+        font-size: 13px;
+    }
+
+    .work-button-wrapper {
+        margin-top: 45px;
+    }
+}
+
+
+
+/* Icon hover effect */
+
+.work-step-icon {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.work-step:hover .work-step-icon {
+    border-color: #32c3df;
+    color: #32c3df;
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(50, 195, 223, 0.20);
+}
+
+/* Active icon stays highlighted */
+
+/* .work-step.active .work-step-icon {
+    border-color: #32c3df;
+    color: #32c3df;
+} */

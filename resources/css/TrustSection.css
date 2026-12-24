@@ -1,0 +1,265 @@
+
+.trust-section {
+    position: relative;
+    padding: 105px 7%;
+    background:
+        radial-gradient(circle at 5% 10%, rgba(47, 192, 223, 0.13), transparent 30%),
+        radial-gradient(circle at 95% 90%, rgba(47, 192, 223, 0.10), transparent 28%),
+        linear-gradient(135deg, #102d58, #1c3f75 65%, #123260);
+    overflow: hidden;
+}
+
+.trust-container {
+    position: relative;
+    z-index: 1;
+    max-width: 1320px;
+    margin: auto;
+}
+
+/* Heading */
+
+.trust-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 55px;
+}
+
+.trust-heading-left {
+    max-width: 650px;
+}
+
+.trust-tag {
+    display: inline-block;
+    color: #35c4e1;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.trust-heading h2 {
+    color: #ffffff;
+    font-size: clamp(30px, 3.5vw, 43px);
+    line-height: 1.2;
+    font-weight: 750;
+    margin: 0;
+}
+
+.trust-heading h2 span {
+    color: #35c4e1;
+}
+
+.trust-heading > p {
+    max-width: 420px;
+    color: #d0dced;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0 0 4px;
+}
+
+/* Cards */
+
+.trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.trust-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    padding: 30px 25px 28px;
+    border-radius: 17px;
+    min-height: 355px;
+    overflow: hidden;
+
+    opacity: 0;
+    transform: translateY(35px);
+
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+
+    transition-delay: calc(var(--card-index) * 0.12s);
+    border: 1px solid transparent;
+}
+
+.trust-section.show .trust-card {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.trust-card:hover {
+    transform: translateY(-10px) !important;
+    border-color: #35c4e1;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+/* Card top */
+
+.trust-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.trust-icon {
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 17px;
+    color: #1c3f75;
+    background: #eaf6fa;
+
+    transition:
+        background 0.35s ease,
+        color 0.35s ease,
+        transform 0.35s ease;
+}
+
+.trust-card:hover .trust-icon {
+    background: #2fc0df;
+    color: #ffffff;
+    transform: rotate(-8deg) scale(1.08);
+}
+
+.trust-number {
+    font-size: 32px;
+    font-weight: 800;
+    color: #e5edf6;
+    transition: color 0.3s ease;
+}
+
+.trust-card:hover .trust-number {
+    color: #35c4e1;
+}
+
+/* Card content */
+
+.trust-card h3 {
+    color: #1c3f75;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 15px;
+}
+
+.trust-card p {
+    color: #687586;
+    font-size: 14px;
+    line-height: 1.75;
+    margin: 0;
+    flex: 1;
+}
+
+/* Bottom accent */
+
+.trust-card-line {
+    height: 3px;
+    width: 35px;
+    border-radius: 10px;
+    background: #2fc0df;
+    margin-top: 24px;
+    transition: width 0.35s ease;
+}
+
+.trust-card:hover .trust-card-line {
+    width: 100%;
+}
+
+/* Links */
+
+.trust-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 45px;
+}
+
+.trust-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.trust-links a span {
+    display: inline-block;
+    color: #35c4e1;
+    margin-left: 4px;
+    transition: transform 0.3s ease;
+}
+
+.trust-links a:hover {
+    color: #35c4e1;
+}
+
+.trust-links a:hover span {
+    transform: translate(3px, -3px);
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+    .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trust-heading {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 700px) {
+    .trust-section {
+        padding: 75px 5%;
+    }
+
+    .trust-heading {
+        flex-direction: column;
+        gap: 18px;
+        margin-bottom: 35px;
+    }
+
+    .trust-heading h2 {
+        font-size: 30px;
+    }
+
+    .trust-heading > p {
+        font-size: 15px;
+    }
+
+    .trust-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .trust-card {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    .trust-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .trust-card,
+    .trust-icon,
+    .trust-card-line {
+        transition: none;
+    }
+}

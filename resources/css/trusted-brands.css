@@ -1,0 +1,157 @@
+
+.trusted-brands-section {
+    width: 100%;
+    padding: 100px 0 110px;
+    background: #ffffff;
+    overflow: hidden;
+
+    background-image: radial-gradient(
+        #e8edf3 1px,
+        transparent 1px
+    );
+
+    background-size: 24px 24px;
+}
+
+.trusted-brands-container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.trusted-brands-container h2 {
+    text-align: center;
+    color: #252d39;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 75px;
+    padding: 0 20px;
+}
+
+/* Logo marquee */
+
+.brands-marquee {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Left and right fade effect */
+
+.brands-marquee::before,
+.brands-marquee::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 120px;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.brands-marquee::before {
+    left: 0;
+    background: linear-gradient(
+        to right,
+        #ffffff,
+        transparent
+    );
+}
+
+.brands-marquee::after {
+    right: 0;
+    background: linear-gradient(
+        to left,
+        #ffffff,
+        transparent
+    );
+}
+
+.brands-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: brandScroll 35s linear infinite;
+}
+
+.brand-item {
+    width: 245px;
+    height: 110px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 15px 30px;
+    flex-shrink: 0;
+}
+
+.brand-item img {
+    max-width: 100%;
+    max-height: 65px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+
+    transition: transform 0.3s ease;
+}
+
+.brand-item img:hover {
+    transform: scale(1.1);
+}
+
+.brands-marquee:hover .brands-track {
+    animation-play-state: paused;
+}
+
+@keyframes brandScroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+
+    .trusted-brands-section {
+        padding: 75px 0;
+    }
+
+    .trusted-brands-container h2 {
+        font-size: 30px;
+        margin-bottom: 45px;
+    }
+
+    .brand-item {
+        width: 190px;
+        height: 90px;
+    }
+
+    .brand-item img {
+        max-height: 55px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+    .trusted-brands-container h2 {
+        font-size: 26px;
+    }
+
+    .brand-item {
+        width: 155px;
+        height: 80px;
+        padding: 12px 20px;
+    }
+
+    .brand-item img {
+        max-height: 45px;
+    }
+}
