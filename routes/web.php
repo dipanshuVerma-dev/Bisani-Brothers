@@ -28,3 +28,8 @@ Route::get('/partner-with-us', function () {
 Route::get('/why-work-with-us', function () {
     return view('welcome');
 });
+
+
+Route::get('/contact', function () {
+    return view('app');
+});

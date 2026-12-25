@@ -9,7 +9,7 @@ export const services = [
     {
         slug: 'sales-growth', navTitle: 'Sales & Growth Solutions', icon: '↗', heroImage: 'https://www.bisanibrothers.com/assets/bg/sales_and_growth_bg.webp', eyebrow: 'SALES AND SERVICE SUPPORT',
         title: 'Sales and Service Support', headline: 'Driving Sales, Expanding Markets.',
-        description: 'Structured sales execution that helps businesses acquire customers, onboard merchants, and scale across regions.',
+        description: 'We accelerate business growth through structured merchant onboarding, focused lead generation, and efficient sales execution across key markets and industries.',
         introTitle: 'Turning Opportunities into Results',
         overview: 'Our Sales & Growth Solutions are designed to help businesses turn opportunities into measurable results. By combining trained field teams, structured processes, and real-time reporting, we drive growth across FinTech, BFSI, lending, and allied sectors, ensuring performance that scales with your ambitions.',
         challengesIntro: 'We address common barriers that keep businesses from growing consistently across markets.',
@@ -31,7 +31,7 @@ export const services = [
     {
         slug: 'survey-market-research', navTitle: 'Survey & Market Research', icon: '⌕', heroImage: 'https://www.bisanibrothers.com/assets/bg/Survery_Marketing_Research.webp', eyebrow: 'SURVEY AND MARKET RESEARCH',
         title: 'Survey & Market Research', headline: 'Understanding Markets. Informing Decisions.',
-        description: 'Actionable insights gathered directly from the ground.',
+        description: 'We gather real-time market insights through structured surveys and on-ground research to help businesses make informed, data-backed decisions.',
         introTitle: 'Real-World Inputs. Strategic Insights.',
         overview: 'Our Survey & Market Research solutions deliver accurate, on-ground data that helps businesses make confident decisions.',
         challengesIntro: 'We help close the gap between assumptions and what is happening in the market.',
@@ -53,7 +53,7 @@ export const services = [
     {
         slug: 'staffing-solutions', navTitle: 'Staffing Solutions', icon: '♧', heroImage: 'https://www.bisanibrothers.com/assets/bg/Staffing_Solutions.webp', eyebrow: 'STAFFING SERVICES',
         title: 'Staffing Services & Feet on Street Workforce', headline: 'Deployed with Purpose.',
-        description: 'Scalable workforce solutions aligned to your business needs.',
+        description: 'We provide trained, deployment-ready manpower to support sales, operations, and business expansion across multiple industries and project requirements.',
         introTitle: 'Talent Aligned with Efficiency',
         overview: 'Our Staffing Solutions provide trained, deployment-ready teams for field sales, operations, and expansion projects.',
         challengesIntro: 'We help teams maintain coverage and quality while staffing needs change.',
@@ -83,7 +83,7 @@ export const services = [
     {
         slug: 'btl-atl', navTitle: 'BTL & ATL Activation', icon: '✦', heroImage: 'https://www.bisanibrothers.com/assets/bg/BTL_ATL_Activities.webp', eyebrow: 'BTL ATL FIELD FORCE SERVICES',
         title: 'BTL ATL Field Force Services', headline: 'Creating Visibility, Driving Engagement.',
-        description: 'On-ground brand execution that connects with audiences.',
+        description: 'We execute on-ground and promotional campaigns that build brand visibility, create audience engagement, and support last-mile sales impact.',
         introTitle: 'Connecting Brands with Audiences',
         overview: 'Our BTL & ATL Activation services create memorable brand experiences and measurable on-ground impact.',
         challengesIntro: 'We bring structure and measurement to brand activity across locations.',
@@ -105,7 +105,7 @@ export const services = [
     {
         slug: 'lending-collection', navTitle: 'Lending & Collection', icon: '₹', heroImage: 'https://www.bisanibrothers.com/assets/bg/Lending_Collection.webp', eyebrow: 'FINANCIAL SERVICES PROVIDER',
         title: 'Financial Services Provider', headline: 'Supporting Financial Journeys Responsibly.',
-        description: 'Structured lending sales and collections execution.',
+        description: 'We support lending operations with trained teams and process-driven customer engagement, helping improve follow-ups, repayments, and overall collection efficiency.',
         introTitle: 'Transparency, Compliance, Efficiency',
         overview: 'Our Lending & Collections Solutions support NBFCs and FinTech companies with disciplined field teams and compliant customer engagement.',
         challengesIntro: 'We help financial institutions expand operations while maintaining consistent customer engagement and oversight.',
@@ -127,7 +127,7 @@ export const services = [
     {
         slug: 'ev-infrastructure', navTitle: 'EV Infrastructure', icon: '⚡', heroImage: 'https://www.bisanibrothers.com/assets/bg/ev.webp', eyebrow: 'EV SUPPORT SERVICES',
         title: 'EV Support Services', headline: 'Powering Expansion, On-Ground Execution.',
-        description: 'We support EV infrastructure companies with location identification, partner onboarding, and rollout coordination to scale charging networks efficiently.',
+        description: 'We support EV infrastructure companies with location identification, partner onboarding, field verification, and rollout coordination to enable faster and efficient expansion of charging networks across markets.',
         introTitle: 'Accelerate Your Charging Network Deployment',
         overview: 'Our EV Infrastructure Rollout Support helps companies identify locations, onboard partners, and coordinate multi-city expansion.',
         challengesIntro: 'Our field coordination helps resolve the practical challenges that can slow charging network rollouts.',

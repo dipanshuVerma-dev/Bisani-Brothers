@@ -20,6 +20,7 @@ import '../css/responsive.css';
 import About from './components/About';
 import PartnerWithUs from './components/PartnerWithUs';
 import WhyWorkWithUs from './components/WhyWorkWithUs';
+import Contact from './components/Contact';
 
 function App() {
     const currentPath = window.location.pathname.replace(/^\/+|\/+$/g, '');
@@ -56,6 +57,16 @@ function App() {
             <>
                 <Navbar />
                 <WhyWorkWithUs />
+                <Footer />
+            </>
+        );
+    }
+
+    if (currentPath === 'contact') {
+        return (
+            <>
+                <Navbar />
+                <Contact />
                 <Footer />
             </>
         );

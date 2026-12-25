@@ -1,6 +1,5 @@
 
 import React from 'react';
-import TrustSection from './TrustSection';
 import '../../css/about.css';
 
 export default function About() {
@@ -202,7 +201,7 @@ export default function About() {
             </section>
 
             {/* EXPERIENCE, EXPERTISE AND TRUST */}
-            <TrustSection />
+            {/* <TrustSection /> */}
 
         </main>
     );

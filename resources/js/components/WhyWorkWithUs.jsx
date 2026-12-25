@@ -1,5 +1,5 @@
 
-import React from 'react';
+import React, { useState } from 'react';
 import {
     Users,
     BarChart3,
@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 
 import '../../css/why-work-with-us.css';
+import TrustSection from './TrustSection';
 
 const challenges = [
     {
@@ -115,11 +116,79 @@ const trustItems = [
     }
 ];
 
+const industries = [
+    'FinTech',
+    'BFSI',
+    'Retail',
+    'E-commerce',
+    'Other'
+];
+
 function WhyWorkWithUs() {
+    const [formData, setFormData] = useState({
+        name: '',
+        email: '',
+        phone: '',
+        industry: '',
+        services: [],
+        requirement: ''
+    });
+
+    const [message, setMessage] = useState('');
+    const [messageType, setMessageType] = useState('');
+
+    const handleChange = (e) => {
+        const { name, value } = e.target;
+
+        setFormData((prev) => ({
+            ...prev,
+            [name]: value
+        }));
+    };
+
+    const handleServiceChange = (e) => {
+        const { value, checked } = e.target;
+
+        setFormData((prev) => ({
+            ...prev,
+            services: checked
+                ? [...prev.services, value]
+                : prev.services.filter((service) => service !== value)
+        }));
+    };
+
     const handleSubmit = (e) => {
         e.preventDefault();
 
-        alert('Please connect the form with your backend to submit the enquiry.');
+        const phoneRegex = /^[+]?[0-9\s()-]{10,15}$/;
+
+        if (!phoneRegex.test(formData.phone.trim())) {
+            setMessage('Please enter a valid contact number.');
+            setMessageType('error');
+            return;
+        }
+
+        if (formData.services.length === 0) {
+            setMessage('Please select at least one service.');
+            setMessageType('error');
+            return;
+        }
+
+        // Frontend demo only. Connect this form to Laravel API
+        // before using it for real enquiry submissions.
+        console.log('Enquiry Data:', formData);
+
+        setMessage('Form validated successfully. Backend connection is pending.');
+        setMessageType('success');
+
+        setFormData({
+            name: '',
+            email: '',
+            phone: '',
+            industry: '',
+            services: [],
+            requirement: ''
+        });
     };
 
     return (
@@ -129,6 +198,10 @@ function WhyWorkWithUs() {
             <section className="why-hero">
                 <div className="why-container">
                     <div className="why-hero-content">
+
+                        <span className="why-hero-label">
+                            BISANI BROTHERS
+                        </span>
 
                         <h1>
                             <span>Execution That</span>
@@ -141,7 +214,8 @@ function WhyWorkWithUs() {
                         </p>
 
                         <a href="/contact-us" className="why-primary-btn">
-                            Talk to Our Team <ArrowRight size={15} />
+                            Talk to Our Team
+                            <ArrowRight size={15} />
                         </a>
 
                     </div>
@@ -153,6 +227,8 @@ function WhyWorkWithUs() {
                 <div className="why-container">
 
                     <div className="why-intro-content">
+                        <span className="why-subtitle">WHY CHOOSE US</span>
+
                         <h2>Scaling is limited by Execution.</h2>
 
                         <p>
@@ -172,11 +248,12 @@ function WhyWorkWithUs() {
                 </div>
             </section>
 
-            {/* Common Challenges Section */}
+            {/* Common Challenges */}
             <section className="why-challenges why-section">
                 <div className="why-container">
 
                     <div className="why-section-heading">
+                        <span className="why-subtitle">BUSINESS CHALLENGES</span>
                         <h2>Common Challenges Businesses Face</h2>
                         <p>
                             These gaps slow momentum and make growth harder to sustain.
@@ -184,13 +261,16 @@ function WhyWorkWithUs() {
                     </div>
 
                     <div className="why-challenge-grid">
-                        {challenges.map((item, index) => {
+                        {challenges.map((item) => {
                             const Icon = item.icon;
 
                             return (
-                                <article className="why-challenge-card" key={index}>
+                                <article
+                                    className="why-challenge-card"
+                                    key={item.title}
+                                >
                                     <div className="why-icon">
-                                        <Icon size={19} strokeWidth={2} />
+                                        <Icon size={20} strokeWidth={2} />
                                     </div>
 
                                     <h3>{item.title}</h3>
@@ -208,6 +288,7 @@ function WhyWorkWithUs() {
                 <div className="why-container">
 
                     <div className="why-section-heading">
+                        <span className="why-subtitle">WHAT WE DO</span>
                         <h2>How We Support Your Business</h2>
                         <p>
                             Integrated execution support designed to work independently or together.
@@ -215,14 +296,16 @@ function WhyWorkWithUs() {
                     </div>
 
                     <div className="why-service-grid">
-                        {services.map((service, index) => {
+                        {services.map((service) => {
                             const Icon = service.icon;
 
                             return (
-                                <article className="why-service-card" key={index}>
-
+                                <article
+                                    className="why-service-card"
+                                    key={service.title}
+                                >
                                     <div className="why-service-icon">
-                                        <Icon size={20} />
+                                        <Icon size={21} />
                                     </div>
 
                                     <h3>{service.title}</h3>
@@ -230,9 +313,9 @@ function WhyWorkWithUs() {
                                     <p>{service.description}</p>
 
                                     <a href={service.link}>
-                                        Explore Solution <ArrowRight size={13} />
+                                        Explore Solution
+                                        <ArrowRight size={14} />
                                     </a>
-
                                 </article>
                             );
                         })}
@@ -246,13 +329,19 @@ function WhyWorkWithUs() {
                 <div className="why-container">
 
                     <div className="why-section-heading">
+                        <span className="why-subtitle">OUR APPROACH</span>
                         <h2>How We Work with Clients</h2>
+                        <p>
+                            A structured process that keeps every project aligned and accountable.
+                        </p>
                     </div>
 
                     <div className="why-process-grid">
-                        {steps.map((step, index) => (
-                            <article className="why-process-card" key={index}>
-
+                        {steps.map((step) => (
+                            <article
+                                className="why-process-card"
+                                key={step.number}
+                            >
                                 <div className="why-step-number">
                                     {step.number}
                                 </div>
@@ -260,7 +349,6 @@ function WhyWorkWithUs() {
                                 <h3>{step.title}</h3>
 
                                 <p>{step.description}</p>
-
                             </article>
                         ))}
                     </div>
@@ -273,6 +361,8 @@ function WhyWorkWithUs() {
                 <div className="why-container">
 
                     <div className="why-contact-heading">
+                        <span className="why-subtitle">GET IN TOUCH</span>
+
                         <h2>Let's Connect</h2>
 
                         <p>
@@ -284,7 +374,10 @@ function WhyWorkWithUs() {
 
                     <div className="why-contact-card">
 
-                        <form className="why-contact-form" onSubmit={handleSubmit}>
+                        <form
+                            className="why-contact-form"
+                            onSubmit={handleSubmit}
+                        >
 
                             <h3>Talk to Us</h3>
 
@@ -295,7 +388,11 @@ function WhyWorkWithUs() {
                                     <input
                                         id="why-name"
                                         type="text"
-                                        placeholder="John Doe"
+                                        name="name"
+                                        placeholder="Your full name"
+                                        value={formData.name}
+                                        onChange={handleChange}
+                                        autoComplete="name"
                                         required
                                     />
                                 </div>
@@ -305,7 +402,11 @@ function WhyWorkWithUs() {
                                     <input
                                         id="why-email"
                                         type="email"
-                                        placeholder="john@company.com"
+                                        name="email"
+                                        placeholder="you@company.com"
+                                        value={formData.email}
+                                        onChange={handleChange}
+                                        autoComplete="email"
                                         required
                                     />
                                 </div>
@@ -315,20 +416,36 @@ function WhyWorkWithUs() {
                                     <input
                                         id="why-phone"
                                         type="tel"
+                                        name="phone"
                                         placeholder="+91 98765 43210"
+                                        value={formData.phone}
+                                        onChange={handleChange}
+                                        autoComplete="tel"
                                         required
                                     />
                                 </div>
 
                                 <div className="why-form-group">
                                     <label htmlFor="why-industry">Industry</label>
-                                    <select id="why-industry" required defaultValue="">
-                                        <option value="" disabled>Select Industry</option>
-                                        <option value="FinTech">FinTech</option>
-                                        <option value="BFSI">BFSI</option>
-                                        <option value="Retail">Retail</option>
-                                        <option value="E-commerce">E-commerce</option>
-                                        <option value="Other">Other</option>
+                                    <select
+                                        id="why-industry"
+                                        name="industry"
+                                        value={formData.industry}
+                                        onChange={handleChange}
+                                        required
+                                    >
+                                        <option value="" disabled>
+                                            Select Industry
+                                        </option>
+
+                                        {industries.map((industry) => (
+                                            <option
+                                                value={industry}
+                                                key={industry}
+                                            >
+                                                {industry}
+                                            </option>
+                                        ))}
                                     </select>
                                 </div>
 
@@ -338,13 +455,19 @@ function WhyWorkWithUs() {
                                 <label>Services You're Interested In</label>
 
                                 <div className="why-checkbox-grid">
-                                    {services.map((service, index) => (
-                                        <label className="why-checkbox" key={index}>
+                                    {services.map((service) => (
+                                        <label
+                                            className="why-checkbox"
+                                            key={service.title}
+                                        >
                                             <input
                                                 type="checkbox"
                                                 name="services"
                                                 value={service.title}
+                                                checked={formData.services.includes(service.title)}
+                                                onChange={handleServiceChange}
                                             />
+
                                             <span>{service.title}</span>
                                         </label>
                                     ))}
@@ -358,14 +481,30 @@ function WhyWorkWithUs() {
 
                                 <textarea
                                     id="why-requirement"
+                                    name="requirement"
                                     rows="4"
                                     placeholder="Tell us briefly what you're looking to achieve..."
+                                    value={formData.requirement}
+                                    onChange={handleChange}
                                 />
                             </div>
 
+                            {message && (
+                                <div
+                                    className={`why-form-message ${messageType}`}
+                                    role="status"
+                                >
+                                    {message}
+                                </div>
+                            )}
+
                             <div className="why-form-submit">
-                                <button type="submit" className="why-primary-btn">
+                                <button
+                                    type="submit"
+                                    className="why-primary-btn"
+                                >
                                     Submit Requirement
+                                    <ArrowRight size={14} />
                                 </button>
                             </div>
 
@@ -375,50 +514,7 @@ function WhyWorkWithUs() {
                 </div>
             </section>
 
-            {/* Trust Section */}
-            <section className="why-trust why-section">
-                <div className="why-container">
-
-                    <div className="why-section-heading">
-                        <h2>Experience, Expertise & Trust — Bisani Brothers</h2>
-
-                        <p>
-                            A registered pan-India offline service provider with a
-                            measurable on-ground track record.
-                        </p>
-                    </div>
-
-                    <p className="why-trust-intro">
-                        Businesses choose Bisani Brothers for integrated offline and
-                        online services — from B2B and B2C sales execution to staffing,
-                        BTL ATL field force, and financial services provider support
-                        with measurable accountability.
-                    </p>
-
-                    <div className="why-trust-grid">
-                        {trustItems.map((item, index) => (
-                            <article className="why-trust-card" key={index}>
-
-                                <div className="why-trust-card-top">
-                                    <span>{index + 1}</span>
-                                </div>
-
-                                <h3>{item.title}</h3>
-
-                                <p>{item.description}</p>
-
-                            </article>
-                        ))}
-                    </div>
-
-                    <div className="why-trust-links">
-                        <a href="/sales-growth">Explore our services</a>
-                        <a href="/contact-us">View our details</a>
-                        <a href="/contact-us">Contact our team</a>
-                    </div>
-
-                </div>
-            </section>
+            <TrustSection />
 
         </main>
     );
