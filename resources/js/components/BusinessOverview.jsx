@@ -1,37 +1,71 @@
 
+import React from 'react';
 import '../../css/business-overview.css';
 
-function BusinessOverview() {
+const businessHighlights = [
+    {
+        number: '01',
+        title: 'Sales & Growth',
+        description: 'Merchant onboarding, lead generation and business expansion.'
+    },
+    {
+        number: '02',
+        title: 'Staffing Solutions',
+        description: 'Trained manpower, field teams and third-party payroll support.'
+    },
+    {
+        number: '03',
+        title: 'Market Research',
+        description: 'Ground-level surveys, verification and actionable insights.'
+    },
+    {
+        number: '04',
+        title: 'Field Execution',
+        description: 'BTL, ATL, brand promotion and EV infrastructure support.'
+    }
+];
 
+function BusinessOverview() {
     return (
         <section className="business-overview">
 
             <div className="business-overview-container">
 
-                <div className="business-overview-heading">
+                {/* Section Heading */}
+                <div className="business-overview-top">
 
-                    <h2>
-                        Empowering Businesses with Smart, Scalable Solutions
-                    </h2>
+                    <div className="business-overview-heading">
+                        <span className="business-overview-label">
+                            ABOUT OUR BUSINESS
+                        </span>
 
-                    <p className="business-overview-subtitle">
-                        FinTech, BFSI, Education, AgriTech & Retail — on-ground
-                        execution across India
-                    </p>
+                        <h2>
+                            Empowering Businesses with
+                            <span> Smart, Scalable Solutions</span>
+                        </h2>
+
+                        <div className="business-overview-line"></div>
+                    </div>
+
+                    <div className="business-overview-intro">
+                        <p>
+                            Bisani Brothers partners with businesses that need
+                            reliable sales execution, staffing deployment, and
+                            market research at scale.
+                        </p>
+
+                        <p>
+                            From FinTech and BFSI to education, agritech, and
+                            retail, we help organisations expand faster with
+                            disciplined field teams, structured reporting,
+                            and measurable outcomes.
+                        </p>
+                    </div>
 
                 </div>
 
-                <div className="business-overview-content">
-
-                    <p>
-                        Bisani Brothers partners with businesses that need
-                        reliable sales execution, staffing deployment, and
-                        market research at scale. From FinTech and BFSI to
-                        education, agritech, and retail, we help organisations
-                        expand faster with disciplined field teams, structured
-                        reporting, and measurable outcomes.
-                    </p>
-
+                {/* Business Description */}
+                <div className="business-overview-description">
                     <p>
                         Our smart, scalable solutions cover merchant onboarding,
                         lead generation, BTL and ATL activations, lending and
@@ -49,18 +83,51 @@ function BusinessOverview() {
                         partnership model built for sustainable growth — not
                         one-off campaigns.
                     </p>
+                </div>
 
-                    <p>
-                        As a registered offline service provider, we deliver
-                        offline and online services together — Sales And Service
-                        Support, Staffing Services, Feet on Street Services,
-                        Gig Services, BTL ATL Field Force Services, Brand
-                        Promotion Activity, B2B and B2C Services, EV Support
-                        Services, Verification Services, Third Party Payroll
-                        Services, and Financial Services Provider support —
-                        with the experience and accountability businesses
-                        expect from a long-term execution partner.
-                    </p>
+                {/* Business Highlights */}
+                <div className="business-overview-cards">
+
+                    {businessHighlights.map((item) => (
+                        <div className="business-overview-card" key={item.number}>
+
+                            <span className="business-card-number">
+                                {item.number}
+                            </span>
+
+                            <div className="business-card-icon">
+                                <span>↗</span>
+                            </div>
+
+                            <h3>{item.title}</h3>
+
+                            <p>{item.description}</p>
+
+                        </div>
+                    ))}
+
+                </div>
+
+                {/* Bottom Information */}
+                <div className="business-overview-bottom">
+
+                    <div className="business-bottom-item">
+                        <span className="business-bottom-icon">⌖</span>
+                        <div>
+                            <strong>Headquartered in Lucknow</strong>
+                            <p>Local expertise, nationwide reach</p>
+                        </div>
+                    </div>
+
+                    <div className="business-bottom-divider"></div>
+
+                    <div className="business-bottom-item">
+                        <span className="business-bottom-icon">✓</span>
+                        <div>
+                            <strong>Built Around Accountability</strong>
+                            <p>Reliable execution and measurable outcomes</p>
+                        </div>
+                    </div>
 
                 </div>
 

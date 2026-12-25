@@ -1,0 +1,771 @@
+
+/* =================================
+   PARTNER WITH US PAGE
+================================= */
+
+.partner-page {
+    width: 100%;
+    overflow: hidden;
+    color: #1c3f75;
+}
+
+.partner-container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.partner-eyebrow {
+    display: inline-block;
+    color: #20b8d5;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+/* HERO */
+
+.partner-hero {
+    position: relative;
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    background-image: url('/images/bg/Partner_With_Us.webp');
+    background-size: cover;
+    background-position: center;
+}
+
+.partner-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(7, 27, 52, 0.88),
+        rgba(7, 27, 52, 0.58) 52%,
+        rgba(7, 27, 52, 0.12)
+    );
+}
+
+.partner-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+    padding: 48px;
+    border-radius: 18px;
+    background: rgba(16, 39, 68, 0.76);
+    backdrop-filter: blur(5px);
+    color: #fff;
+}
+
+.partner-hero-content h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin: 0 0 22px;
+    font-weight: 750;
+}
+
+.partner-hero-content h1 span {
+    color: #2fc2df;
+}
+
+.partner-hero-content p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #e3ebf4;
+    margin-bottom: 30px;
+}
+
+.partner-primary-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 25px;
+    border-radius: 5px;
+    background: #2fc2df;
+    color: #07345c;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.partner-primary-btn:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+.partner-primary-btn span {
+    font-size: 22px;
+}
+
+/* INTRODUCTION */
+
+.partner-intro-section {
+    padding: 100px 0;
+    background: #fff;
+}
+
+.partner-intro-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.partner-section-heading h2 {
+    font-size: 42px;
+    line-height: 1.25;
+    color: #1c3f75;
+    margin: 0;
+}
+
+.partner-section-heading h2 span {
+    display: block;
+    color: #2fc2df;
+}
+
+.partner-heading-line {
+    width: 75px;
+    height: 4px;
+    border-radius: 5px;
+    background: #2fc2df;
+    margin-top: 25px;
+}
+
+.partner-intro-content {
+    padding-left: 28px;
+    border-left: 3px solid #2fc2df;
+}
+
+.partner-intro-content p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #69778a;
+    margin-bottom: 16px;
+}
+
+.partner-intro-content p:last-child {
+    margin-bottom: 0;
+}
+
+.partner-intro-content strong {
+    color: #1c3f75;
+}
+
+/* COMMON CENTERED HEADING */
+
+.partner-centered-heading {
+    max-width: 750px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.partner-centered-heading h2 {
+    font-size: 38px;
+    line-height: 1.25;
+    color: #1c3f75;
+    margin: 0 0 15px;
+}
+
+.partner-centered-heading > p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #738093;
+    margin: 0;
+}
+
+/* OPPORTUNITIES */
+
+.partner-opportunities-section {
+    padding: 90px 0;
+    background: #f5f8fc;
+}
+
+.partner-opportunity-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.partner-opportunity-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 24px;
+    border: 1px solid #e5edf4;
+    background: #fff;
+    border-radius: 9px;
+    transition: all 0.3s ease;
+}
+
+.partner-opportunity-item:hover {
+    border-color: #2fc2df;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(28, 63, 117, 0.06);
+}
+
+.partner-check {
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8faff;
+    color: #16a8c7;
+    border-radius: 50%;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.partner-opportunity-item p {
+    color: #344b68;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.partner-opportunity-note {
+    margin: 30px auto 0;
+    max-width: 800px;
+    text-align: center;
+    color: #748093;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* BENEFITS */
+
+.partner-benefits-section {
+    padding: 100px 0;
+    background: #fff;
+}
+
+.partner-benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.partner-benefit-card {
+    position: relative;
+    min-height: 245px;
+    padding: 32px 27px;
+    background: #f8fafc;
+    border: 1px solid #e7edf4;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.partner-benefit-card:hover {
+    transform: translateY(-6px);
+    border-color: #2fc2df;
+    box-shadow: 0 14px 35px rgba(28, 63, 117, 0.08);
+}
+
+.partner-benefit-number {
+    position: absolute;
+    top: 12px;
+    right: 20px;
+    font-size: 43px;
+    font-weight: 800;
+    color: #eaf0f6;
+}
+
+.partner-benefit-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #e5f9fd;
+    color: #19a9c7;
+    font-size: 25px;
+    margin-bottom: 23px;
+}
+
+.partner-benefit-card h3 {
+    position: relative;
+    color: #1c3f75;
+    font-size: 18px;
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.partner-benefit-card p {
+    position: relative;
+    color: #748093;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* WHY TRUST US */
+
+.partner-trust-section {
+    padding: 85px 0;
+    background: #f5f8fc;
+}
+
+.partner-trust-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.partner-trust-item {
+    text-align: center;
+    padding: 32px 18px;
+    background: #fff;
+    border: 1px solid #e7edf4;
+    border-radius: 10px;
+}
+
+.partner-trust-item strong {
+    display: block;
+    color: #1c3f75;
+    font-size: 30px;
+    font-weight: 750;
+    margin-bottom: 12px;
+}
+
+.partner-trust-item p {
+    color: #778396;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* TESTIMONIALS */
+
+.partner-testimonials-section {
+    padding: 100px 0;
+    background: #fff;
+}
+
+.partner-testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.partner-testimonial-card {
+    padding: 32px 28px;
+    border: 1px solid #e6edf4;
+    border-radius: 12px;
+    background: #fff;
+    transition: all 0.3s ease;
+}
+
+.partner-testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(28, 63, 117, 0.07);
+}
+
+.partner-quote-mark {
+    height: 45px;
+    color: #2fc2df;
+    font-family: Georgia, serif;
+    font-size: 65px;
+    line-height: 1;
+}
+
+.partner-testimonial-message {
+    min-height: 145px;
+    color: #69778a;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 15px 0 25px;
+}
+
+.partner-testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-top: 20px;
+    border-top: 1px solid #edf1f5;
+}
+
+.partner-avatar {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #e7f9fd;
+    color: #168eac;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.partner-testimonial-author h3 {
+    color: #1c3f75;
+    font-size: 15px;
+    margin: 0 0 5px;
+}
+
+.partner-testimonial-author span {
+    color: #8290a0;
+    font-size: 12px;
+}
+
+/* APPLICATION */
+
+.partner-application-section {
+    padding: 100px 0;
+    background: #f3f7fb;
+}
+
+.partner-application-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: start;
+    gap: 70px;
+}
+
+.partner-application-info {
+    padding-top: 30px;
+}
+
+.partner-application-info h2 {
+    color: #1c3f75;
+    font-size: 44px;
+    line-height: 1.2;
+    margin: 0 0 22px;
+}
+
+.partner-application-info h2 span {
+    display: block;
+    color: #2fc2df;
+}
+
+.partner-application-info > p {
+    color: #738093;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.partner-contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.partner-contact-list a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #1c3f75;
+    text-decoration: none;
+}
+
+.partner-contact-icon {
+    width: 47px;
+    height: 47px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e2f8fc;
+    color: #169ebc;
+    border-radius: 50%;
+    font-size: 21px;
+}
+
+.partner-contact-list a div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.partner-contact-list small {
+    color: #8793a1;
+    font-size: 12px;
+}
+
+.partner-contact-list strong {
+    color: #1c3f75;
+    font-size: 14px;
+}
+
+.partner-form-card {
+    padding: 40px;
+    background: #fff;
+    border-radius: 14px;
+    border: 1px solid #e7edf4;
+    box-shadow: 0 15px 40px rgba(28, 63, 117, 0.06);
+}
+
+.partner-form-heading {
+    margin-bottom: 30px;
+}
+
+.partner-form-heading h3 {
+    color: #1c3f75;
+    font-size: 25px;
+    margin: 0 0 9px;
+}
+
+.partner-form-heading p {
+    color: #8491a0;
+    font-size: 13px;
+    margin: 0;
+}
+
+.partner-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.partner-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 21px;
+}
+
+.partner-form-group label {
+    color: #344b68;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.partner-form-group input,
+.partner-form-group select,
+.partner-form-group textarea {
+    width: 100%;
+    min-height: 49px;
+    padding: 13px 15px;
+    border: 1px solid #dce5ed;
+    border-radius: 6px;
+    background: #fff;
+    color: #344b68;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.partner-form-group textarea {
+    resize: vertical;
+    min-height: 115px;
+}
+
+.partner-form-group input:focus,
+.partner-form-group select:focus,
+.partner-form-group textarea:focus {
+    border-color: #2fc2df;
+    box-shadow: 0 0 0 3px rgba(47, 194, 223, 0.12);
+}
+
+.partner-form-group input::placeholder,
+.partner-form-group textarea::placeholder {
+    color: #a0aab5;
+}
+
+.partner-submit-btn {
+    width: 100%;
+    min-height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #1c3f75;
+    color: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.partner-submit-btn:hover {
+    background: #2fc2df;
+    color: #08375b;
+}
+
+.partner-submit-btn span {
+    font-size: 21px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+    .partner-intro-grid,
+    .partner-application-grid {
+        gap: 40px;
+    }
+
+    .partner-section-heading h2 {
+        font-size: 35px;
+    }
+
+    .partner-benefit-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .partner-trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .partner-application-info h2 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .partner-container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .partner-hero {
+        min-height: 520px;
+        background-position: 60% center;
+    }
+
+    .partner-hero-content {
+        padding: 35px 28px;
+    }
+
+    .partner-hero-content h1 {
+        font-size: 43px;
+    }
+
+    .partner-hero-content p {
+        font-size: 16px;
+    }
+
+    .partner-intro-section,
+    .partner-benefits-section,
+    .partner-testimonials-section,
+    .partner-application-section {
+        padding: 70px 0;
+    }
+
+    .partner-intro-grid,
+    .partner-application-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .partner-intro-content {
+        padding-left: 20px;
+    }
+
+    .partner-centered-heading h2 {
+        font-size: 32px;
+    }
+
+    .partner-opportunities-section,
+    .partner-trust-section {
+        padding: 70px 0;
+    }
+
+    .partner-opportunity-list {
+        grid-template-columns: 1fr;
+    }
+
+    .partner-testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .partner-testimonial-message {
+        min-height: auto;
+    }
+
+    .partner-application-info {
+        padding-top: 0;
+    }
+
+    .partner-form-card {
+        padding: 28px 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .partner-container {
+        padding-left: 17px;
+        padding-right: 17px;
+    }
+
+    .partner-hero {
+        min-height: 480px;
+    }
+
+    .partner-hero-content {
+        padding: 28px 21px;
+    }
+
+    .partner-hero-content h1 {
+        font-size: 35px;
+    }
+
+    .partner-hero-content p {
+        font-size: 15px;
+    }
+
+    .partner-primary-btn {
+        padding: 14px 18px;
+        font-size: 13px;
+    }
+
+    .partner-section-heading h2,
+    .partner-application-info h2 {
+        font-size: 30px;
+    }
+
+    .partner-centered-heading h2 {
+        font-size: 27px;
+    }
+
+    .partner-benefit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .partner-benefit-card {
+        min-height: 205px;
+    }
+
+    .partner-trust-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .partner-trust-item {
+        padding: 25px 12px;
+    }
+
+    .partner-trust-item strong {
+        font-size: 24px;
+    }
+
+    .partner-trust-item p {
+        font-size: 12px;
+    }
+
+    .partner-form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .partner-form-card {
+        padding: 25px 18px;
+    }
+
+    .partner-contact-list strong {
+        font-size: 12px;
+    }
+}

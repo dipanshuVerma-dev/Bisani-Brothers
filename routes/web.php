@@ -9,10 +9,22 @@ Route::get('/', function () {
 Route::get('/{service}', function () {
     return view('welcome');
 })->whereIn('service', [
-    'sales-growth',
-    'survey-market-research',
-    'staffing-solutions',
-    'btl-atl',
-    'lending-collection',
-    'ev-infrastructure',
-]);
+            'sales-growth',
+            'survey-market-research',
+            'staffing-solutions',
+            'btl-atl',
+            'lending-collection',
+            'ev-infrastructure',
+        ]);
+
+
+Route::get('/about', function () {
+    return view('app');
+});
+Route::get('/partner-with-us', function () {
+    return view('welcome');
+});
+
+Route::get('/why-work-with-us', function () {
+    return view('welcome');
+});

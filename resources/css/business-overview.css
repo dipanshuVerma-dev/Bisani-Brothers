@@ -1,83 +1,296 @@
+
+/* BUSINESS OVERVIEW */
+
 .business-overview {
     width: 100%;
-    background: #f8f9fc;
-    padding: 65px 25px 75px;
+    padding: 100px 25px;
+    background: #f5f8fc;
+    position: relative;
+    overflow: hidden;
 }
 
 .business-overview-container {
-    max-width: 960px;
+    max-width: 1240px;
     margin: 0 auto;
 }
 
-.business-overview-heading {
-    text-align: center;
-    margin-bottom: 42px;
+/* TOP CONTENT */
+
+.business-overview-top {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 85px;
+    align-items: center;
+    margin-bottom: 55px;
+}
+
+.business-overview-label {
+    display: inline-block;
+    color: #2fc2df;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
 }
 
 .business-overview-heading h2 {
-    color: #204477;
-    font-size: 36px;
+    color: #1c3f75;
+    font-size: 43px;
     font-weight: 700;
-    line-height: 1.3;
-    margin-bottom: 18px;
+    line-height: 1.25;
+    margin: 0;
 }
 
-.business-overview-subtitle {
-    color: #626970;
-    font-size: 19px;
-    line-height: 1.5;
+.business-overview-heading h2 span {
+    display: block;
+    color: #2fc2df;
 }
 
-.business-overview-content p {
-    color: #656b72;
-    font-size: 17px;
-    line-height: 1.55;
-    margin-bottom: 22px;
+.business-overview-line {
+    width: 75px;
+    height: 4px;
+    background: #2fc2df;
+    border-radius: 5px;
+    margin-top: 25px;
 }
 
-.business-overview-content p:last-child {
+/* INTRODUCTION */
+
+.business-overview-intro {
+    padding-left: 28px;
+    border-left: 3px solid #2fc2df;
+}
+
+.business-overview-intro p {
+    color: #657386;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 16px;
+}
+
+.business-overview-intro p:last-child {
     margin-bottom: 0;
 }
 
-/* Tablet */
+/* DESCRIPTION */
 
-@media (max-width: 768px) {
+.business-overview-description {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    margin-bottom: 55px;
+}
 
+.business-overview-description p {
+    color: #667487;
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* BUSINESS CARDS */
+
+.business-overview-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.business-overview-card {
+    position: relative;
+    min-height: 235px;
+    padding: 30px 25px;
+    background: #ffffff;
+    border: 1px solid #e8eef5;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.business-overview-card:hover {
+    transform: translateY(-7px);
+    border-color: #2fc2df;
+    box-shadow: 0 15px 35px rgba(28, 63, 117, 0.09);
+}
+
+.business-card-number {
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    font-size: 38px;
+    font-weight: 700;
+    color: #edf3f8;
+}
+
+.business-card-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e9faff;
+    color: #169fbd;
+    border-radius: 10px;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.business-overview-card h3 {
+    color: #1c3f75;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.business-overview-card p {
+    color: #748092;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* BOTTOM INFORMATION */
+
+.business-overview-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    margin-top: 55px;
+    padding: 28px 35px;
+    background: #1c3f75;
+    border-radius: 12px;
+}
+
+.business-bottom-item {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.business-bottom-icon {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(47, 194, 223, 0.16);
+    color: #2fc2df;
+    font-size: 25px;
+    border-radius: 50%;
+}
+
+.business-bottom-item strong {
+    display: block;
+    color: #ffffff;
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.business-bottom-item p {
+    color: #c4d4e7;
+    font-size: 13px;
+    margin: 0;
+}
+
+.business-bottom-divider {
+    width: 1px;
+    height: 45px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* TABLET */
+
+@media (max-width: 992px) {
     .business-overview {
-        padding: 55px 22px;
+        padding: 80px 22px;
+    }
+
+    .business-overview-top {
+        gap: 40px;
     }
 
     .business-overview-heading h2 {
-        font-size: 30px;
+        font-size: 35px;
     }
 
-    .business-overview-subtitle {
-        font-size: 17px;
+    .business-overview-cards {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .business-overview-content p {
-        font-size: 16px;
+    .business-overview-bottom {
+        gap: 25px;
     }
 }
 
-/* Mobile */
+/* MOBILE */
 
-@media (max-width: 480px) {
-
+@media (max-width: 768px) {
     .business-overview {
-        padding: 45px 18px;
+        padding: 65px 20px;
+    }
+
+    .business-overview-top {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-bottom: 40px;
     }
 
     .business-overview-heading h2 {
-        font-size: 26px;
+        font-size: 34px;
     }
 
-    .business-overview-subtitle {
-        font-size: 15px;
+    .business-overview-intro {
+        padding-left: 20px;
     }
 
-    .business-overview-content p {
-        font-size: 15px;
-        line-height: 1.6;
+    .business-overview-description {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-bottom: 40px;
+    }
+
+    .business-overview-cards {
+        gap: 15px;
+    }
+
+    .business-overview-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 28px 22px;
+    }
+
+    .business-bottom-divider {
+        width: 100%;
+        height: 1px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+    .business-overview {
+        padding: 50px 17px;
+    }
+
+    .business-overview-heading h2 {
+        font-size: 28px;
+    }
+
+    .business-overview-label {
+        font-size: 11px;
+    }
+
+    .business-overview-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .business-overview-card {
+        min-height: 190px;
+    }
+
+    .business-overview-bottom {
+        margin-top: 35px;
     }
 }
