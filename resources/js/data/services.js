@@ -1,3 +1,5 @@
+import { ArrowUpRight, Banknote, Megaphone, Search, UsersRound, Zap } from 'lucide-react';
+
 const whyChooseUs = [
     { title: 'Pan-Industry Execution Experience', text: 'Deep execution experience across FinTech, FMCG, retail, and other sectors.' },
     { title: 'Rapid Team Deployment & Scalability', text: 'Teams can be deployed and scaled to match project needs and timelines.' },
@@ -7,7 +9,7 @@ const whyChooseUs = [
 
 export const services = [
     {
-        slug: 'sales-growth', navTitle: 'Sales & Growth Solutions', icon: '↗', heroImage: 'https://www.bisanibrothers.com/assets/bg/sales_and_growth_bg.webp', eyebrow: 'SALES AND SERVICE SUPPORT',
+        slug: 'sales-growth', navTitle: 'Sales & Growth Solutions', icon: ArrowUpRight, heroImage: 'https://www.bisanibrothers.com/assets/bg/sales_and_growth_bg.webp', eyebrow: 'SALES AND SERVICE SUPPORT',
         title: 'Sales and Service Support', headline: 'Driving Sales, Expanding Markets.',
         description: 'We accelerate business growth through structured merchant onboarding, focused lead generation, and efficient sales execution across key markets and industries.',
         introTitle: 'Turning Opportunities into Results',
@@ -29,7 +31,7 @@ export const services = [
         closingText: 'Tell us about your sales goals and our team will get in touch to discuss the right field execution plan.'
     },
     {
-        slug: 'survey-market-research', navTitle: 'Survey & Market Research', icon: '⌕', heroImage: 'https://www.bisanibrothers.com/assets/bg/Survery_Marketing_Research.webp', eyebrow: 'SURVEY AND MARKET RESEARCH',
+        slug: 'survey-market-research', navTitle: 'Survey & Market Research', icon: Search, heroImage: 'https://www.bisanibrothers.com/assets/bg/Survery_Marketing_Research.webp', eyebrow: 'SURVEY AND MARKET RESEARCH',
         title: 'Survey & Market Research', headline: 'Understanding Markets. Informing Decisions.',
         description: 'We gather real-time market insights through structured surveys and on-ground research to help businesses make informed, data-backed decisions.',
         introTitle: 'Real-World Inputs. Strategic Insights.',
@@ -51,7 +53,7 @@ export const services = [
         closingText: 'Tell us what you need to learn about your market and we will plan the field research with you.'
     },
     {
-        slug: 'staffing-solutions', navTitle: 'Staffing Solutions', icon: '♧', heroImage: 'https://www.bisanibrothers.com/assets/bg/Staffing_Solutions.webp', eyebrow: 'STAFFING SERVICES',
+        slug: 'staffing-solutions', navTitle: 'Staffing Solutions', icon: UsersRound, heroImage: 'https://www.bisanibrothers.com/assets/bg/Staffing_Solutions.webp', eyebrow: 'STAFFING SERVICES',
         title: 'Staffing Services & Feet on Street Workforce', headline: 'Deployed with Purpose.',
         description: 'We provide trained, deployment-ready manpower to support sales, operations, and business expansion across multiple industries and project requirements.',
         introTitle: 'Talent Aligned with Efficiency',
@@ -81,7 +83,7 @@ export const services = [
         closingText: 'Share your staffing needs and our team will get in touch to plan deployment.'
     },
     {
-        slug: 'btl-atl', navTitle: 'BTL & ATL Activation', icon: '✦', heroImage: 'https://www.bisanibrothers.com/assets/bg/BTL_ATL_Activities.webp', eyebrow: 'BTL ATL FIELD FORCE SERVICES',
+        slug: 'btl-atl', navTitle: 'BTL & ATL Activation', icon: Megaphone, heroImage: 'https://www.bisanibrothers.com/assets/bg/BTL_ATL_Activities.webp', eyebrow: 'BTL ATL FIELD FORCE SERVICES',
         title: 'BTL ATL Field Force Services', headline: 'Creating Visibility, Driving Engagement.',
         description: 'We execute on-ground and promotional campaigns that build brand visibility, create audience engagement, and support last-mile sales impact.',
         introTitle: 'Connecting Brands with Audiences',
@@ -103,7 +105,7 @@ export const services = [
         closingText: 'Tell us about your campaign and we will help plan on-ground execution.'
     },
     {
-        slug: 'lending-collection', navTitle: 'Lending & Collection', icon: '₹', heroImage: 'https://www.bisanibrothers.com/assets/bg/Lending_Collection.webp', eyebrow: 'FINANCIAL SERVICES PROVIDER',
+        slug: 'lending-collection', navTitle: 'Lending & Collection', icon: Banknote, heroImage: 'https://www.bisanibrothers.com/assets/bg/Lending_Collection.webp', eyebrow: 'FINANCIAL SERVICES PROVIDER',
         title: 'Financial Services Provider', headline: 'Supporting Financial Journeys Responsibly.',
         description: 'We support lending operations with trained teams and process-driven customer engagement, helping improve follow-ups, repayments, and overall collection efficiency.',
         introTitle: 'Transparency, Compliance, Efficiency',
@@ -125,7 +127,7 @@ export const services = [
         closingText: 'Share your operational requirements and our team will get in touch.'
     },
     {
-        slug: 'ev-infrastructure', navTitle: 'EV Infrastructure', icon: '⚡', heroImage: 'https://www.bisanibrothers.com/assets/bg/ev.webp', eyebrow: 'EV SUPPORT SERVICES',
+        slug: 'ev-infrastructure', navTitle: 'EV Infrastructure', icon: Zap, heroImage: 'https://www.bisanibrothers.com/assets/bg/ev.webp', eyebrow: 'EV SUPPORT SERVICES',
         title: 'EV Support Services', headline: 'Powering Expansion, On-Ground Execution.',
         description: 'We support EV infrastructure companies with location identification, partner onboarding, field verification, and rollout coordination to enable faster and efficient expansion of charging networks across markets.',
         introTitle: 'Accelerate Your Charging Network Deployment',

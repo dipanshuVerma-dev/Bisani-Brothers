@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { ArrowRight, Check, Mail, Phone, TrendingUp } from 'lucide-react';
 import TrustSection from './TrustSection';
 import '../../css/partner-with-us.css';
 
@@ -99,7 +100,7 @@ function PartnerWithUs() {
 
                         <a href="#partner-application" className="partner-primary-btn">
                             Apply to Work on Projects
-                            <span>→</span>
+                            <span><ArrowRight size={18} aria-hidden="true" /></span>
                         </a>
                     </div>
                 </div>
@@ -173,7 +174,7 @@ function PartnerWithUs() {
                     <div className="partner-opportunity-list">
                         {opportunities.map((item, index) => (
                             <div className="partner-opportunity-item" key={index}>
-                                <span className="partner-check">✓</span>
+                                <span className="partner-check"><Check size={18} aria-hidden="true" /></span>
                                 <p>{item}</p>
                             </div>
                         ))}
@@ -212,7 +213,7 @@ function PartnerWithUs() {
                                     {item.number}
                                 </span>
 
-                                <div className="partner-benefit-icon">↗</div>
+                                <div className="partner-benefit-icon"><TrendingUp size={24} aria-hidden="true" /></div>
 
                                 <h3>{item.title}</h3>
 
@@ -327,7 +328,7 @@ function PartnerWithUs() {
                             <div className="partner-contact-list">
 
                                 <a href="mailto:contact@bisanibrother.com">
-                                    <span className="partner-contact-icon">✉</span>
+                                    <span className="partner-contact-icon"><Mail size={20} aria-hidden="true" /></span>
                                     <div>
                                         <small>Send an Email</small>
                                         <strong>contact@bisanibrother.com</strong>
@@ -335,7 +336,7 @@ function PartnerWithUs() {
                                 </a>
 
                                 <a href="tel:+915224530208">
-                                    <span className="partner-contact-icon">☎</span>
+                                    <span className="partner-contact-icon"><Phone size={20} aria-hidden="true" /></span>
                                     <div>
                                         <small>Call Us Directly</small>
                                         <strong>+91-522-4530208</strong>
@@ -448,7 +449,7 @@ function PartnerWithUs() {
                                 </div>
 
                                 <button type="submit" className="partner-submit-btn">
-                                    Apply Now <span>→</span>
+                                    Apply Now <span><ArrowRight size={18} aria-hidden="true" /></span>
                                 </button>
 
                             </form>

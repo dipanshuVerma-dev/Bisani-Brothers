@@ -8,6 +8,7 @@ import {
 } from 'react-icons/fi';
 
 import '../../css/TrustSection.css';
+import { ArrowUpRight } from 'lucide-react';
 
 const trustItems = [
     {
@@ -121,15 +122,15 @@ export default function TrustSection() {
 
                 <div className="trust-links">
                     <a href="#services">
-                        Explore our services <span>↗</span>
+                        Explore our services <span><ArrowUpRight size={17} aria-hidden="true" /></span>
                     </a>
 
                     <a href="#case-studies">
-                        View case studies <span>↗</span>
+                        View case studies <span><ArrowUpRight size={17} aria-hidden="true" /></span>
                     </a>
 
                     <a href="#contact">
-                        Contact our team <span>↗</span>
+                        Contact our team <span><ArrowUpRight size={17} aria-hidden="true" /></span>
                     </a>
                 </div>
 

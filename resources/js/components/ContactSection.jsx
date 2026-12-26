@@ -1,5 +1,6 @@
 
 import React, { useEffect, useRef, useState } from 'react';
+import { ArrowRight, Handshake, Send } from 'lucide-react';
 import '../../css/ContactSection.css';
 
 export default function ContactSection() {
@@ -47,15 +48,15 @@ export default function ContactSection() {
                     <div className="contact-actions">
                         <div>
                             <small>FOR BUSINESSES</small>
-                            <a href="#services" className="contact-btn primary">
-                                Explore Solutions <span>▣</span>
+                            <a href="/why-work-with-us" className="contact-btn primary">
+                                Explore Solutions <span><ArrowRight size={18} aria-hidden="true" /></span>
                             </a>
                         </div>
 
                         <div>
                             <small>FOR PARTNERS</small>
-                            <a href="#partners" className="contact-btn secondary">
-                                Become a Sales Partner <span>♧</span>
+                            <a href="/partner-with-us" className="contact-btn secondary">
+                                Become a Sales Partner <span><Handshake size={18} aria-hidden="true" /></span>
                             </a>
                         </div>
                     </div>
@@ -76,7 +77,7 @@ export default function ContactSection() {
                         <textarea placeholder="How can we help you?"></textarea>
 
                         <button type="submit">
-                            Send Message <span>➤</span>
+                            Send Message <span><Send size={18} aria-hidden="true" /></span>
                         </button>
                     </form>
                 </div>

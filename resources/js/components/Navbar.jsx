@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ChevronDown, Menu, X } from 'lucide-react';
+import { ArrowRight, ChevronDown, Circle, Menu, Search, X } from 'lucide-react';
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaYoutube } from 'react-icons/fa';
 import { services } from '../data/services';
 import '../../css/navbar.css';
@@ -19,7 +19,7 @@ export default function Navbar() {
                 <div className="top-bar-content">
                     <div className="top-bar-text" aria-label="Empowering Businesses with Smart, Scalable Solutions">
                         <span>Empowering Businesses with Smart, Scalable Solutions</span>
-                        <span aria-hidden="true">•</span>
+                        <Circle size={5} aria-hidden="true" />
                         <span>Empowering Businesses with Smart, Scalable Solutions</span>
                     </div>
                     <div className="social-links">
@@ -53,7 +53,7 @@ export default function Navbar() {
                                 {services.map((service) => (
                                     <a href={`/${service.slug}`} key={service.slug} onClick={closeMenus}>
                                         <span>{service.navTitle}</span>
-                                        <span className="service-dropdown-arrow" aria-hidden="true">→</span>
+                                        <span className="service-dropdown-arrow" aria-hidden="true"><ArrowRight size={16} /></span>
                                     </a>
                                 ))}
                             </div>
@@ -65,7 +65,7 @@ export default function Navbar() {
 
                     <div className="navbar-search">
                         <input type="search" placeholder="Search..." aria-label="Search" />
-                        <span aria-hidden="true">⌕</span>
+                        <Search size={16} aria-hidden="true" />
                     </div>
 
                     <button

@@ -1,5 +1,6 @@
 
 import '../../css/hero.css';
+import { ArrowRight } from 'lucide-react';
 
 function Hero() {
     return (
@@ -40,7 +41,7 @@ function Hero() {
                                 });
                             }}
                         >
-                            Connect for Growth <span>→</span>
+                            Connect for Growth <span><ArrowRight size={20} aria-hidden="true" /></span>
                         </button>
 
                         <button

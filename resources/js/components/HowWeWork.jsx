@@ -81,7 +81,7 @@ function HowWeWork() {
 
                 <div className="work-button-wrapper">
 
-                    <a href="/contact" className="work-button">
+                    <a href="/why-work-with-us" className="work-button">
                         Work With Us
                         <ArrowRight size={21} />
                     </a>

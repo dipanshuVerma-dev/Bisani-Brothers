@@ -1,8 +1,19 @@
 
 import React from 'react';
+import { ArrowRight } from 'lucide-react';
 import '../../css/about.css';
+import { FaHandshake, FaUsers } from 'react-icons/fa';
+
+
 
 export default function About() {
+
+    const scrollToCTA = () => {
+        document.getElementById('about-cta-section')?.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+        });
+    };
     return (
         <main className="about-page">
 
@@ -22,10 +33,19 @@ export default function About() {
                             and long-term partnerships.
                         </p>
 
-                        <a href="#about-company" className="about-hero-btn">
+                        {/* <a href="#about-cta-section" className="about-hero-btn">
                             Know More About Us
-                            <span>→</span>
-                        </a>
+                            <span><ArrowRight size={20} aria-hidden="true" /></span>
+                        </a> */}
+
+                        <button
+                            type="button"
+                            onClick={scrollToCTA}
+                            className="about-hero-btn"
+                        >
+                            Know More About Us
+                            <span><ArrowRight size={20} aria-hidden="true" /></span>
+                        </button>
                     </div>
                 </div>
             </section>
@@ -155,50 +175,39 @@ export default function About() {
                 </div>
             </section>
 
+
             {/* CALL TO ACTION */}
-            <section className="about-cta-section">
+
+            <section className="about-cta-section" id="about-cta-section">
                 <div className="about-container">
                     <div className="about-cta-content">
-                        <span className="about-eyebrow">LET'S GROW TOGETHER</span>
 
                         <h2>Let's Build What's Next</h2>
 
                         <p>
-                            If you're looking to partner with a team that
-                            values ownership, execution, and long-term
-                            thinking, we'd be glad to start a conversation.
+                            If you're looking to partner with a team that values
+                            ownership, execution, and long-term thinking, we'd
+                            be glad to start a conversation.
                         </p>
 
                         <div className="about-cta-buttons">
+
                             <a href="/partner-with-us" className="about-cta-primary">
-                                Partner With Us <span>→</span>
+                                <FaHandshake className="cta-icon" />
+                                Partner With Us
                             </a>
 
                             <a href="/careers" className="about-cta-secondary">
-                                Join Our Team <span>→</span>
-                            </a>
-                        </div>
-
-                        <div className="about-contact-options">
-                            <a href="mailto:contact@bisanibrother.com">
-                                <span>✉</span>
-                                <div>
-                                    <small>Send an Email</small>
-                                    <strong>contact@bisanibrother.com</strong>
-                                </div>
+                                <FaUsers className="cta-icon" />
+                                Join Our Team
                             </a>
 
-                            <a href="tel:+915224530208">
-                                <span>☎</span>
-                                <div>
-                                    <small>Call Us Directly</small>
-                                    <strong>+91-522-4530208</strong>
-                                </div>
-                            </a>
                         </div>
+
                     </div>
                 </div>
             </section>
+
 
             {/* EXPERIENCE, EXPERTISE AND TRUST */}
             {/* <TrustSection /> */}

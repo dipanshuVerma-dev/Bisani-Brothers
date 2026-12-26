@@ -1,5 +1,6 @@
 
 import React from 'react';
+import { Check, MapPin, TrendingUp } from 'lucide-react';
 import '../../css/business-overview.css';
 
 const businessHighlights = [
@@ -96,7 +97,7 @@ function BusinessOverview() {
                             </span>
 
                             <div className="business-card-icon">
-                                <span>↗</span>
+                                <TrendingUp size={24} aria-hidden='true' />
                             </div>
 
                             <h3>{item.title}</h3>
@@ -112,7 +113,7 @@ function BusinessOverview() {
                 <div className="business-overview-bottom">
 
                     <div className="business-bottom-item">
-                        <span className="business-bottom-icon">⌖</span>
+                        <span className="business-bottom-icon"><MapPin size={23} aria-hidden="true" /></span>
                         <div>
                             <strong>Headquartered in Lucknow</strong>
                             <p>Local expertise, nationwide reach</p>
@@ -122,7 +123,7 @@ function BusinessOverview() {
                     <div className="business-bottom-divider"></div>
 
                     <div className="business-bottom-item">
-                        <span className="business-bottom-icon">✓</span>
+                        <span className="business-bottom-icon"><Check size={23} aria-hidden="true" /></span>
                         <div>
                             <strong>Built Around Accountability</strong>
                             <p>Reliable execution and measurable outcomes</p>

@@ -75,7 +75,7 @@ export default function ServiceDetail({ service }) {
 
                         {service.detailSections.map((section) => (
                             <section className="service-detail-story" key={section.title}>
-                                <div className="service-story-mark" aria-hidden="true">{service.icon}</div>
+                                <div className="service-story-mark" aria-hidden="true"><service.icon size={28} /></div>
                                 <div>
                                     <span className="service-story-label">SPECIALIST SUPPORT</span>
                                     <h2>{section.title}</h2>

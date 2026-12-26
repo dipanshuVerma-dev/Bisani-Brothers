@@ -1,4 +1,5 @@
 import '../../css/services.css';
+import { ArrowRight } from 'lucide-react';
 import { services } from '../data/services';
 
 function Services() {
@@ -13,11 +14,11 @@ function Services() {
                 <div className="services-grid">
                     {services.map((service) => (
                         <article className="service-card" key={service.slug}>
-                            <div className="service-icon" aria-hidden="true">{service.icon}</div>
+                            <div className="service-icon" aria-hidden="true"><service.icon size={28} /></div>
                             <h3>{service.navTitle}</h3>
                             <p>{service.description}</p>
                             <a href={`/${service.slug}`}>
-                                {service.eyebrow} <span aria-hidden="true">→</span>
+                                {service.eyebrow} <span aria-hidden="true"><ArrowRight size={16} /></span>
                             </a>
                         </article>
                     ))}
