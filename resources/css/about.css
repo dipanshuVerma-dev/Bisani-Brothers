@@ -512,3 +512,37 @@
         width: 100%;
     }
 }
+/* Keep the About page content grids readable on tablets and phones. */
+@media (max-width: 900px) {
+    .about-company-section,
+    .about-story-section {
+        padding: 72px 0;
+    }
+
+    .about-company-grid,
+    .about-story-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
+    }
+
+    .about-purpose-grid {
+        margin-top: 48px;
+    }
+}
+
+@media (max-width: 600px) {
+    .about-container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .about-purpose-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        margin-top: 36px;
+    }
+
+    .about-purpose-card {
+        min-height: 0;
+    }
+}

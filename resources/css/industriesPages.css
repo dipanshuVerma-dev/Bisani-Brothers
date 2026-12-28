@@ -76,18 +76,18 @@
 
 /* INDUSTRY SECTION */
 
-.industries-section {
+.industries-page .industries-section {
     padding: 85px 0 95px;
     background: #f7f9fc;
 }
 
-.industries-heading {
+.industries-page .industries-heading {
     max-width: 720px;
     margin: 0 auto 48px;
     text-align: center;
 }
 
-.industries-heading>span,
+.industries-page .industries-heading>span,
 .industry-trust-heading>span {
     display: inline-block;
     color: #20aeca;
@@ -96,7 +96,7 @@
     letter-spacing: 2px;
 }
 
-.industries-heading h2 {
+.industries-page .industries-heading h2 {
     color: #173b68;
     font-size: clamp(28px, 4vw, 39px);
     line-height: 1.3;
@@ -104,7 +104,7 @@
     margin: 13px 0;
 }
 
-.industries-heading p {
+.industries-page .industries-heading p {
     color: #718096;
     font-size: 15px;
     line-height: 1.8;
@@ -153,7 +153,7 @@
     letter-spacing: 1px;
 }
 
-.industry-icon {
+.industries-page .industry-icon {
     width: 55px;
     height: 55px;
     display: flex;
@@ -165,7 +165,7 @@
     transition: .3s ease;
 }
 
-.industry-card:hover .industry-icon {
+.industries-page .industry-card:hover .industry-icon {
     background: #1c3f75;
     color: #fff;
 }

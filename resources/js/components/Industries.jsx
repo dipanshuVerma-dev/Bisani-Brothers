@@ -20,7 +20,7 @@ function Industries() {
     ];
 
     return (
-        <section className="industries-section">
+        <section className="industries-section home-industries-section">
 
             <div className="industries-heading">
                 <h2>Industries We Serve</h2>

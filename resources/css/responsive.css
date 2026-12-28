@@ -3,8 +3,6 @@ html { scroll-behavior: smooth; }
 body { min-width: 320px; overflow-x: hidden; }
 img, svg { max-width: 100%; }
 
-/* Correct the hero panel's invalid background declaration. */
-.hero-content { background: rgba(8, 35, 67, 0.76); }
 
 @media (max-width: 1024px) {
     .navbar-container { gap: 12px; padding-inline: 18px; }
@@ -27,9 +25,9 @@ img, svg { max-width: 100%; }
     .stat-item:nth-child(2) { border-right: 0; }
     .stat-item:nth-child(-n + 2) { border-bottom: 1px solid #eee; }
     .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .industries-section { min-height: 0; }
-    .industries-heading { margin-bottom: 48px; }
-    .industries-footer { margin-top: 52px; }
+    .home-industries-section { min-height: 0; }
+    .home-industries-section .industries-heading { margin-bottom: 48px; }
+    .home-industries-section .industries-footer { margin-top: 52px; }
     .testimonials-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .work-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .contact-container { grid-template-columns: 1fr; }
@@ -44,7 +42,7 @@ img, svg { max-width: 100%; }
     .hero-section { min-height: 540px; background-position: 58% center; }
     .hero-container { padding: 32px 16px; }
     .hero-content { width: 100%; padding: 26px 20px; border-radius: 18px; }
-    .hero-content h1 { font-size: clamp(30px, 9vw, 38px); }
+    .hero-content h1 { font-size: clamp(30px, 8vw, 38px); }
     .hero-content h2 { font-size: clamp(22px, 6vw, 27px); }
     .hero-content p { font-size: 15px; margin-bottom: 24px; }
     .hero-buttons { flex-direction: column; align-items: stretch; }
@@ -60,13 +58,13 @@ img, svg { max-width: 100%; }
     .services-grid, .testimonials-grid { grid-template-columns: 1fr; }
     .service-card { min-height: 0; padding: 26px 22px; }
 
-    .industries-section { padding: 58px 0; }
-    .industries-heading { padding-inline: 18px; margin-bottom: 40px; }
-    .industries-heading h2 { font-size: 29px; }
-    .industries-heading p { font-size: 14px; }
+    .home-industries-section { padding: 58px 0; }
+    .home-industries-section .industries-heading { padding-inline: 18px; margin-bottom: 40px; }
+    .home-industries-section .industries-heading h2 { font-size: 29px; }
+    .home-industries-section .industries-heading p { font-size: 14px; }
     .industries-track { gap: 34px; }
     .industry-item { min-width: 84px; }
-    .industry-icon { width: 64px; height: 64px; margin-bottom: 13px; }
+    .home-industries-section .industry-icon { width: 64px; height: 64px; margin-bottom: 13px; }
     .industry-item h3 { font-size: 14px; }
 
     .business-overview { padding: 48px 18px; }

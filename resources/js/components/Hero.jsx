@@ -13,15 +13,11 @@ function Hero() {
                 <div className="hero-content">
 
                     <h1>
-                        <span>Offline & Online</span>
-                        <span>Sales, Service</span>
-                        <span>Support</span>
+                        <span>Offline, Online Sales, Service & Support</span>
                     </h1>
 
                     <h2>
-                        and Field Force Solutions
-                        <br />
-                        Partner
+                        & Field Force Solutions Partner
                     </h2>
 
                     <p>

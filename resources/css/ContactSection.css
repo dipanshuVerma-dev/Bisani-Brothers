@@ -157,6 +157,12 @@
 }
 
 .contact-form button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    max-width: 100%;
+    white-space: nowrap;
     margin-top: 20px;
     padding: 18px 32px;
     background: #173d75;
@@ -176,7 +182,8 @@
 }
 
 .contact-form button span {
-    margin-left: 10px;
+    display: inline-flex;
+    align-items: center;
 }
 
 /* Responsive */

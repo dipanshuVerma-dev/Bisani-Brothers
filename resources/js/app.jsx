@@ -16,7 +16,6 @@ import TrustSection from './components/TrustSection';
 import Footer from './components/Footer';
 import ServiceDetail from './components/ServiceDetail';
 import { services } from './data/services';
-import '../css/responsive.css';
 import About from './components/About';
 import PartnerWithUs from './components/PartnerWithUs';
 import WhyWorkWithUs from './components/WhyWorkWithUs';
@@ -26,6 +25,7 @@ import FAQs from './components/FAQs';
 import Blog from './components/Blog';
 import IndustriesPages from './components/IndustriesPages';
 import IndustryPagesDetail from './components/IndustryPagesDetail';
+import '../css/responsive.css';
 
 function App() {
     const currentPath = window.location.pathname.replace(/^\/+|\/+$/g, '');
