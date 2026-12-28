@@ -29,6 +29,9 @@ import IndustriesPages from './components/IndustriesPages';
 import IndustryPagesDetail from './components/IndustryPagesDetail';
 import '../css/responsive.css';
 import CaseStudies from './components/CaseStudies';
+import Preloader from './components/Preloader';
+import Privacy from './components/Privacy';
+import Terms from './components/Terms';
 
 function App() {
     const currentPath = window.location.pathname.replace(/^\/+|\/+$/g, '');
@@ -168,6 +171,28 @@ function App() {
         );
     }
 
+    if (currentPath === 'privacy') {
+        return (
+            <>
+                <Navbar />
+                <Privacy />w
+                <TrustSection />
+                <Footer />
+            </>
+        );
+    }
+
+    if (currentPath === 'terms') {
+        return (
+            <>
+                <Navbar />
+                <Terms />
+                <TrustSection />
+                <Footer />
+            </>
+        );
+    }
+
     return (
         <>
             <Navbar />
@@ -187,4 +212,10 @@ function App() {
     );
 }
 
-createRoot(document.getElementById('app')).render(<App />);
+
+createRoot(document.getElementById('app')).render(
+    <>
+        <Preloader />
+        <App />
+    </>
+);

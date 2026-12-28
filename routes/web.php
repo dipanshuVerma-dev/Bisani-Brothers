@@ -60,3 +60,10 @@ Route::get('/case-studies/{slug}', function () {
 Route::get('/case-studies', function () {
     return view('welcome');
 });
+Route::get('/privacy', function () {
+    return view('welcome');
+});
+
+Route::get('/terms', function () {
+    return view('app');
+});

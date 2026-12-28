@@ -133,9 +133,9 @@ export default function Footer() {
                     <p>© 2026 Bisani Brothers. All Rights Reserved.</p>
 
                     <div>
-                        <a href="#privacy">Privacy Policy</a>
+                        <a href="/privacy">Privacy Policy</a>
                         <span></span>
-                        <a href="#terms">Terms of Service</a>
+                        <a href="/terms">Terms of Service</a>
                     </div>
                 </div>
 
