@@ -28,6 +28,7 @@ import Blog from './components/Blog';
 import IndustriesPages from './components/IndustriesPages';
 import IndustryPagesDetail from './components/IndustryPagesDetail';
 import '../css/responsive.css';
+import CaseStudies from './components/CaseStudies';
 
 function App() {
     const currentPath = window.location.pathname.replace(/^\/+|\/+$/g, '');
@@ -146,15 +147,26 @@ function App() {
     }
 
     if (currentPath === 'industries') {
-    return (
-        <>
-            <Navbar />
-            <IndustriesPages />
-            <TrustSection />
-            <Footer />
-        </>
-    );
-}
+        return (
+            <>
+                <Navbar />
+                <IndustriesPages />
+                <TrustSection />
+                <Footer />
+            </>
+        );
+    }
+
+    if (currentPath === 'case-studies') {
+        return (
+            <>
+                <Navbar />
+                <CaseStudies />
+                <TrustSection />
+                <Footer />
+            </>
+        );
+    }
 
     return (
         <>

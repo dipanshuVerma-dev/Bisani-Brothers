@@ -85,8 +85,8 @@ export default function Footer() {
 
                     <div className="footer-links">
                         <h3>COMPANY</h3>
-                        <a href="#about">About Us</a>
-                        <a href="#case-studies">Case Studies</a>
+                        <a href="/about">About Us</a>
+                        <a href="/case-studies">Case Studies</a>
                         <a href="/industriesPage">Industries</a>
                         <a href="/careers">Careers</a>
                         <a href="/blog">Blog & Insights</a>
@@ -103,11 +103,12 @@ export default function Footer() {
 
                     <div className="footer-links">
                         <h3>SOLUTIONS</h3>
-                        <a href="#sales">Sales & Growth Solution</a>
-                        <a href="#survey">Survey & Market Research</a>
-                        <a href="#staffing">Staffing Solutions</a>
-                        <a href="#btl">BTL & ATL Activations</a>
-                        <a href="#lending">Lending & Collection</a>
+                        <a href="/sales-growth">Sales & Growth Solution</a>
+                        <a href="/survey-market-research">Survey & Market Research</a>
+                        <a href="/staffing-solutions">Staffing Solutions</a>
+                        <a href="/btl-atl">BTL & ATL Activations</a>
+                        <a href="/lending-collection">Lending & Collection</a>
+                        <a href="/ev-infrastructure">EV Infrastructure Support</a>
                     </div>
 
                 </div>
