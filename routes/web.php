@@ -33,3 +33,22 @@ Route::get('/why-work-with-us', function () {
 Route::get('/contact', function () {
     return view('app');
 });
+
+Route::get('/careers', function () {
+    return view('welcome');
+});
+Route::get('/faqs', function () {
+    return view('welcome');
+});
+
+Route::get('/blog', function () {
+    return view('welcome');
+});
+
+Route::get('/industriesPage', function () {
+    return view('welcome');
+});
+
+Route::get('/industries/{slug}', function ($slug) {
+    return view('app');
+});

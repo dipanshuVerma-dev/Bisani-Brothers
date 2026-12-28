@@ -1,0 +1,501 @@
+
+/* =========================================
+   INDUSTRY DETAIL PAGE
+========================================= */
+
+.industry-detail-page {
+    width: 100%;
+    overflow: hidden;
+    color: #26364a;
+}
+
+.industry-detail-container {
+    width: min(1180px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+/* HERO */
+
+.industry-detail-hero {
+    position: relative;
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(110deg, rgba(7, 27, 54, .94), rgba(28, 63, 117, .82)),
+        url('/images/bg/Careers_page.webp') center/cover no-repeat;
+}
+
+.industry-detail-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, rgba(47, 194, 223, .08), transparent);
+}
+
+.industry-detail-hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 65px;
+    padding-bottom: 65px;
+    color: #fff;
+}
+
+.industry-breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 40px;
+    color: rgba(255, 255, 255, .7);
+    font-size: 12px;
+}
+
+.industry-breadcrumb a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.industry-breadcrumb a:hover {
+    color: #2fc2df;
+}
+
+.industry-detail-eyebrow {
+    display: block;
+    color: #2fc2df;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.industry-detail-hero h1 {
+    max-width: 850px;
+    font-size: clamp(34px, 5vw, 54px);
+    line-height: 1.18;
+    font-weight: 750;
+    margin: 0 0 18px;
+}
+
+.industry-detail-hero p {
+    max-width: 720px;
+    color: rgba(255, 255, 255, .85);
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0 0 28px;
+}
+
+.industry-detail-hero-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 22px;
+    background: #2fc2df;
+    color: #10375d;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 750;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.industry-detail-hero-btn:hover {
+    background: #fff;
+}
+
+/* OVERVIEW */
+
+.industry-overview-section {
+    padding: 85px 0;
+    background: #fff;
+}
+
+.industry-overview-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.industry-overview-heading > span,
+.industry-detail-section-heading > span {
+    color: #20aeca;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.industry-overview-heading h2 {
+    color: #173b68;
+    font-size: clamp(27px, 4vw, 38px);
+    line-height: 1.3;
+    margin: 15px 0 0;
+}
+
+.industry-overview-content p {
+    color: #68788c;
+    font-size: 15px;
+    line-height: 1.95;
+    margin: 0 0 22px;
+}
+
+.industry-overview-content a,
+.industry-story-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #1c3f75;
+    font-size: 13px;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.industry-overview-content a:hover,
+.industry-story-card a:hover {
+    color: #20aeca;
+}
+
+/* SECTION HEADINGS */
+
+.industry-deliverables-section,
+.industry-relevant-section,
+.industry-impact-section,
+.industry-stories-section {
+    padding: 80px 0;
+}
+
+.industry-deliverables-section,
+.industry-impact-section {
+    background: #f7f9fc;
+}
+
+.industry-relevant-section,
+.industry-stories-section {
+    background: #fff;
+}
+
+.industry-detail-section-heading {
+    max-width: 700px;
+    text-align: center;
+    margin: 0 auto 42px;
+}
+
+.industry-detail-section-heading h2 {
+    color: #173b68;
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 750;
+    margin: 12px 0;
+}
+
+.industry-detail-section-heading p {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* DELIVERABLES */
+
+.industry-deliverables-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.industry-deliverable-card {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    min-height: 95px;
+    padding: 22px;
+    background: #fff;
+    border: 1px solid #e5ebf2;
+    border-radius: 8px;
+    transition: .25s ease;
+}
+
+.industry-deliverable-card:hover {
+    transform: translateY(-4px);
+    border-color: #2fc2df;
+    box-shadow: 0 10px 25px rgba(20, 49, 83, .07);
+}
+
+.industry-deliverable-icon {
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(47, 194, 223, .12);
+    color: #1c3f75;
+    border-radius: 8px;
+}
+
+.industry-deliverable-card h3 {
+    color: #173b68;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* RELEVANT SERVICES */
+
+.industry-services-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.industry-service-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 17px 22px;
+    background: #f7f9fc;
+    border: 1px solid #e7edf4;
+    border-radius: 6px;
+    color: #173b68;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.industry-service-item svg {
+    color: #20aeca;
+    flex-shrink: 0;
+}
+
+/* IMPACT */
+
+.industry-impact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.industry-impact-card {
+    padding: 35px 20px;
+    text-align: center;
+    background: #fff;
+    border: 1px solid #e5ebf2;
+    border-radius: 9px;
+    box-shadow: 0 7px 25px rgba(20, 49, 83, .04);
+}
+
+.industry-impact-card h3 {
+    color: #1c3f75;
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 800;
+    margin: 0 0 10px;
+}
+
+.industry-impact-card p {
+    color: #718096;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* SUCCESS STORIES */
+
+.industry-stories-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.industry-story-card {
+    padding: 28px;
+    background: #f7f9fc;
+    border: 1px solid #e7edf4;
+    border-radius: 9px;
+}
+
+.industry-story-card > span {
+    color: #20aeca;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.industry-story-card h3 {
+    color: #173b68;
+    font-size: 20px;
+    line-height: 1.45;
+    margin: 14px 0;
+}
+
+.industry-story-card p {
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0 0 20px;
+}
+
+/* CONTACT */
+
+.industry-detail-contact {
+    padding: 65px 0;
+    color: #fff;
+    background: linear-gradient(110deg, #0a2344, #1c3f75);
+}
+
+.industry-detail-contact-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.industry-detail-contact-inner > div:first-child {
+    max-width: 430px;
+}
+
+.industry-detail-contact-inner > div:first-child > span {
+    color: #2fc2df;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.industry-detail-contact h2 {
+    color: #fff;
+    font-size: clamp(25px, 3vw, 34px);
+    line-height: 1.3;
+    margin: 12px 0;
+}
+
+.industry-detail-contact p {
+    color: rgba(255, 255, 255, .75);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.industry-detail-contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.industry-detail-contact-links a,
+.industry-detail-contact-links span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.industry-detail-contact-links svg {
+    color: #2fc2df;
+    flex-shrink: 0;
+}
+
+.industry-detail-contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 22px;
+    background: #2fc2df;
+    color: #10375d;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 750;
+    text-decoration: none;
+    transition: .25s ease;
+}
+
+.industry-detail-contact-btn:hover {
+    background: #fff;
+}
+
+/* NOT FOUND */
+
+.industry-not-found {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.industry-not-found h1 {
+    color: #173b68;
+}
+
+.industry-not-found a {
+    color: #1c3f75;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .industry-overview-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .industry-detail-contact-inner {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 600px) {
+    .industry-detail-container {
+        width: min(100% - 30px, 1180px);
+    }
+
+    .industry-detail-hero {
+        min-height: 390px;
+    }
+
+    .industry-detail-hero-content {
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .industry-breadcrumb {
+        margin-bottom: 30px;
+        flex-wrap: wrap;
+    }
+
+    .industry-overview-section,
+    .industry-deliverables-section,
+    .industry-relevant-section,
+    .industry-impact-section,
+    .industry-stories-section {
+        padding: 60px 0;
+    }
+
+    .industry-deliverables-grid,
+    .industry-impact-grid,
+    .industry-stories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .industry-deliverable-card {
+        padding: 18px;
+    }
+
+    .industry-impact-card {
+        padding: 28px 15px;
+    }
+
+    .industry-detail-contact {
+        padding: 50px 0;
+    }
+
+    .industry-detail-contact-inner {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .industry-detail-contact-btn {
+        justify-content: center;
+    }
+}

@@ -21,10 +21,18 @@ import About from './components/About';
 import PartnerWithUs from './components/PartnerWithUs';
 import WhyWorkWithUs from './components/WhyWorkWithUs';
 import Contact from './components/Contact';
+import Careers from './components/Careers';
+import FAQs from './components/FAQs';
+import Blog from './components/Blog';
+import IndustriesPages from './components/IndustriesPages';
+import IndustryPagesDetail from './components/IndustryPagesDetail';
 
 function App() {
     const currentPath = window.location.pathname.replace(/^\/+|\/+$/g, '');
     const currentService = services.find((service) => service.slug === currentPath);
+    const industrySlug = currentPath.startsWith('industries/')
+        ? currentPath.slice('industries/'.length)
+        : null;
 
     if (currentService) {
         return <ServiceDetail service={currentService} />;
@@ -72,6 +80,54 @@ function App() {
         );
     }
 
+    if (currentPath === 'careers') {
+        return (
+            <>
+                <Navbar />
+                <Careers />
+                <TrustSection />
+                <Footer />
+            </>
+        );
+    }
+
+    if (currentPath === 'faqs') {
+        return (
+            <>
+                <Navbar />
+                <FAQs />
+                <TrustSection />
+                <Footer />
+            </>
+        );
+    }
+
+    if (currentPath === 'blog') {
+        return (
+            <>
+                <Navbar />
+                <Blog />
+                <TrustSection />
+                <Footer />
+            </>
+        );
+    }
+
+    if (currentPath === 'industriesPage') {
+        return (
+            <>
+                <Navbar />
+                <IndustriesPages />
+                <TrustSection />
+                <Footer />
+            </>
+        );
+    }
+
+    if (industrySlug) {
+        return <IndustryPagesDetail slug={industrySlug} />;
+    }
+
     return (
         <>
             <Navbar />
@@ -85,7 +141,6 @@ function App() {
             <HowWeWork />
             <ContactSection />
             <TrustSection />
-            {/* <About /> */}
             <Footer />
 
         </>

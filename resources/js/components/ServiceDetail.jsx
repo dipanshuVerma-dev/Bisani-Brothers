@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import TrustSection from './TrustSection';
-import ContactSection from './ContactSection';
+import ServiceEnquiryForm from './ServiceEnquiryForm';
 import '../../css/service-detail.css';
 
 const whyIntro = 'By acting as an extension of your sales organization, we help you reach new markets, onboard more customers, and deliver consistent results.';
@@ -26,7 +26,18 @@ export default function ServiceDetail({ service }) {
                             <div className="service-title-rule" aria-hidden="true" />
                             <h2>{service.headline}</h2>
                             <p>{service.description}</p>
-                            <a className="service-know-more" href="#service-details">
+                            <a
+                                className="service-know-more"
+                 f               href="#contact-form"
+                                onClick={(e) => {
+                                    e.preventDefault();
+
+                                    document.getElementById('contact-form')?.scrollIntoView({
+                                        behavior: 'smooth',
+                                        block: 'start'
+                                    });
+                                }}
+                            >
                                 Know More <ArrowRight size={22} />
                             </a>
                         </div>
@@ -131,7 +142,7 @@ export default function ServiceDetail({ service }) {
                     </div>
                 </section>
             </main>
-            <ContactSection />
+            <ServiceEnquiryForm serviceTitle={service.title} />
             <TrustSection />
             <Footer />
         </>

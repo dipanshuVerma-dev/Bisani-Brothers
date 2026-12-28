@@ -27,23 +27,22 @@ function Industries() {
 
                 <p>
                     Empowering diverse businesses with smart, scalable
-                    on-ground and digital solutions across FinTech, BFSI,
-                    education, agritech, and retail.
+                    on-ground and digital solutions across FinTech,
+                    BFSI, education, agritech, and retail.
                 </p>
             </div>
 
             <div className="industries-slider">
-
                 <div className="industries-track">
 
-                    {[1, 2, 3, 4].map((group) => (
+                    {[1, 2].map((group) => (
                         <div className="industries-group" key={group}>
 
-                            {industries.map((industry, index) => {
+                            {industries.map((industry) => {
                                 const Icon = industry.icon;
-3
+
                                 return (
-                                    <div className="industry-item" key={index}>
+                                    <div className="industry-item" key={industry.name}>
 
                                         <div className="industry-icon">
                                             <Icon size={35} strokeWidth={1.8} />
@@ -59,8 +58,8 @@ function Industries() {
                     ))}
 
                 </div>
-
             </div>
+
             <div className="industries-footer">
                 + Other Service-Based Industries
             </div>

@@ -87,12 +87,18 @@ export default function Footer() {
                         <h3>COMPANY</h3>
                         <a href="#about">About Us</a>
                         <a href="#case-studies">Case Studies</a>
-                        <a href="#industries">Industries</a>
-                        <a href="#careers">Careers</a>
-                        <a href="#blog">Blog & Insights</a>
-                        <a href="#faqs">FAQs</a>
-                        <a href="#contact">Contact Us</a>
-                        <a href="#csr">CSR</a>
+                        <a href="/industriesPage">Industries</a>
+                        <a href="/careers">Careers</a>
+                        <a href="/blog">Blog & Insights</a>
+                        <a href="/faqs">FAQs</a>
+                        <a href="/contact">Contact Us</a>
+                        <a
+                            href="https://skill-art.org/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            CSR
+                        </a>
                     </div>
 
                     <div className="footer-links">

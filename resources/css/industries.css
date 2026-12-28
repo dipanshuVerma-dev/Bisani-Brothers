@@ -1,83 +1,113 @@
+
+/* =========================================
+   INDUSTRIES SECTION
+========================================= */
+
 .industries-section {
+    position: relative;
     width: 100%;
     min-height: 710px;
-    padding: 105px 0 90px;
-
-    background-color: #1d417c;
-
-    background-image:
-        radial-gradient(rgba(255, 255, 255, 0.045) 1px,
-            transparent 1px);
-
+    padding: 100px 0 85px;
+    background-color: #1d417c !important;
+    background-image: radial-gradient(
+        rgba(255, 255, 255, 0.045) 1px,
+        transparent 1px
+    );
     background-size: 24px 24px;
     overflow: hidden;
+    box-sizing: border-box;
 }
 
-.industries-heading {
+.industries-section *,
+.industries-section *::before,
+.industries-section *::after {
+    box-sizing: border-box;
+}
+
+/* Heading */
+
+.industries-section .industries-heading {
     text-align: center;
     padding: 0 25px;
-    margin-bottom: 90px;
+    margin-bottom: 85px;
 }
 
-.industries-heading h2 {
-    color: #ffffff;
-    font-size: 50px;
+.industries-section .industries-heading h2 {
+    color: #ffffff !important;
+    font-size: 46px;
     font-weight: 700;
-    margin-bottom: 15px;
+    margin: 0 0 18px;
 }
 
-.industries-heading p {
-    color: #c2d5ee;
-    font-size: 19px;
-    line-height: 1.6;
+.industries-section .industries-heading p {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #c2d5ee !important;
+    font-size: 18px;
+    line-height: 1.7;
 }
 
-/* Moving slider */
+/* Slider */
 
-.industries-slider {
+.industries-section .industries-slider {
     width: 100%;
     overflow: hidden;
 }
 
-.industries-track {
+.industries-section .industries-track {
+    display: flex;
+    width: max-content;
+    animation: industriesMove 25s linear infinite;
+    will-change: transform;
+}
+
+.industries-section .industries-group {
     display: flex;
     align-items: center;
     justify-content: space-around;
-
-    width: max-content;
-    gap: 110px;
-
-    animation: industriesMove 25s linear infinite;
+    flex-shrink: 0;
+    gap: 100px;
+    padding-right: 100px;
 }
 
-.industry-item {
-    min-width: 100px;
+/* Industry Items */
+
+.industries-section .industry-item {
+    min-width: 110px;
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
 }
 
-.industry-icon {
+.industries-section .industry-icon {
     width: 86px;
     height: 86px;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
-    background: #dc6265;
-    color: #ffffff;
-
+    background: #dc6265 !important;
+    color: #ffffff !important;
     border-radius: 50%;
     margin-bottom: 20px;
+    transition: all 0.3s ease;
 }
 
-.industry-item h3 {
-    color: #ffffff;
+.industries-section .industry-item:hover .industry-icon {
+    background: #2fc2df !important;
+    transform: translateY(-7px);
+}
+
+.industries-section .industry-item h3 {
+    color: #ffffff !important;
     font-size: 19px;
     font-weight: 600;
+    margin: 0;
+    white-space: nowrap;
 }
+
+/* Animation */
 
 @keyframes industriesMove {
     from {
@@ -89,14 +119,14 @@
     }
 }
 
-.industries-slider:hover .industries-track {
+.industries-section .industries-slider:hover .industries-track {
     animation-play-state: paused;
 }
 
-/* Footer text */
+/* Footer */
 
-.industries-footer {
-    color: #ffffff;
+.industries-section .industries-footer {
+    color: #ffffff !important;
     font-size: 21px;
     font-weight: 600;
     text-align: center;
@@ -112,28 +142,29 @@
         padding: 75px 0;
     }
 
-    .industries-heading {
+    .industries-section .industries-heading {
         margin-bottom: 65px;
     }
 
-    .industries-heading h2 {
+    .industries-section .industries-heading h2 {
         font-size: 36px;
     }
 
-    .industries-heading p {
+    .industries-section .industries-heading p {
         font-size: 16px;
     }
 
-    .industries-track {
+    .industries-section .industries-group {
         gap: 65px;
+        padding-right: 65px;
     }
 
-    .industry-icon {
+    .industries-section .industry-icon {
         width: 70px;
         height: 70px;
     }
 
-    .industry-item h3 {
+    .industries-section .industry-item h3 {
         font-size: 16px;
     }
 }
@@ -142,65 +173,25 @@
 
 @media (max-width: 480px) {
 
-    .industries-heading h2 {
+    .industries-section {
+        padding: 65px 0;
+    }
+
+    .industries-section .industries-heading h2 {
         font-size: 30px;
     }
 
-    .industries-heading p {
+    .industries-section .industries-heading p {
         font-size: 14px;
     }
 
-    .industries-track {
+    .industries-section .industries-group {
         gap: 45px;
+        padding-right: 45px;
     }
 
-    .industries-footer {
+    .industries-section .industries-footer {
         font-size: 17px;
         margin-top: 65px;
     }
-}
-
-
-.industries-slider {
-    width: 100%;
-    overflow: hidden;
-}
-
-.industries-track {
-    display: flex;
-    width: max-content;
-    animation: industriesMove 30s linear infinite;
-    will-change: transform;
-}
-
-.industries-group {
-    display: flex;
-    align-items: center;
-    flex-shrink: 0;
-    gap: 75px;
-    padding-right: 75px;
-}
-
-.industry-item {
-    min-width: 100px;
-    flex-shrink: 0;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-}
-
-@keyframes industriesMove {
-    from {
-        transform: translateX(0);
-    }
-
-    to {
-        transform: translateX(-25%);
-    }
-}
-
-.industries-slider:hover .industries-track {
-    animation-play-state: paused;
 }
