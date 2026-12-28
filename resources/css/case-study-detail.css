@@ -1,0 +1,287 @@
+.case-study-page {
+    color: #26364a;
+}
+
+.case-study-container {
+    width: min(1180px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.case-study-hero {
+    padding: 54px 0 76px;
+    color: #fff;
+    background: linear-gradient(125deg, #0b2549, #1d417c 72%, #24538e);
+}
+
+.case-study-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 44px;
+    color: #d8e7f6;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.case-study-back:hover {
+    color: #32c2e5;
+}
+
+.case-study-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(260px, .7fr);
+    align-items: center;
+    gap: 64px;
+}
+
+.case-study-hero-copy {
+    max-width: 760px;
+}
+
+.case-study-eyebrow,
+.case-study-section-label {
+    display: inline-block;
+    color: #42c9e4;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.case-study-hero h1 {
+    margin: 15px 0 20px;
+    color: #fff;
+    font-size: clamp(34px, 5vw, 56px);
+    line-height: 1.12;
+}
+
+.case-study-hero-copy > p {
+    max-width: 720px;
+    margin: 0;
+    color: #d7e3f1;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.case-study-summary {
+    padding: 28px;
+    border: 1px solid rgba(255, 255, 255, .16);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, .09);
+}
+
+.case-study-summary-icon {
+    width: 50px;
+    height: 50px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    background: #32c2e5;
+    color: #10345c;
+}
+
+.case-study-summary-label {
+    color: #9fc3e5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.case-study-summary h2 {
+    margin: 8px 0 20px;
+    color: #fff;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.case-study-industry-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.case-study-industry-list span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 10px;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, .1);
+    color: #e6f0fb;
+    font-size: 13px;
+}
+
+.case-study-industry-list svg {
+    flex: 0 0 auto;
+    color: #42c9e4;
+}
+
+.case-study-outcome-section {
+    padding: 72px 0;
+    background: #f6f9fc;
+}
+
+.case-study-outcome-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 42px;
+    align-items: center;
+    padding: 38px;
+    border: 1px solid #e4ebf3;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.case-study-outcome-card h2,
+.case-study-cta h2 {
+    margin: 12px 0 0;
+    color: #173b68;
+    font-size: clamp(25px, 3vw, 34px);
+    line-height: 1.25;
+}
+
+.case-study-outcome-card > p {
+    margin: 0;
+    color: #68788c;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.case-study-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    margin-top: 28px;
+    padding: 30px 36px;
+    border-radius: 14px;
+    background: #173b68;
+}
+
+.case-study-cta h2 {
+    margin: 0 0 8px;
+    color: #fff;
+    font-size: 24px;
+}
+
+.case-study-cta p {
+    margin: 0;
+    color: #d4e1f0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.case-study-cta a {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-height: 48px;
+    padding: 0 18px;
+    border-radius: 6px;
+    background: #32c2e5;
+    color: #10345c;
+    font-size: 14px;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.case-study-not-found {
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 20px;
+    text-align: center;
+}
+
+.case-study-not-found > span {
+    color: #20aeca;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.case-study-not-found h1 {
+    margin: 12px 0;
+    color: #173b68;
+    font-size: clamp(28px, 5vw, 40px);
+}
+
+.case-study-not-found p {
+    margin: 0 0 22px;
+    color: #68788c;
+}
+
+.case-study-not-found a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #173b68;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+@media (max-width: 760px) {
+    .case-study-hero {
+        padding: 38px 0 54px;
+    }
+
+    .case-study-back {
+        margin-bottom: 32px;
+    }
+
+    .case-study-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .case-study-summary {
+        padding: 22px;
+    }
+
+    .case-study-outcome-card {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 26px;
+    }
+
+    .case-study-cta {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 26px;
+    }
+}
+
+@media (max-width: 480px) {
+    .case-study-container {
+        width: calc(100% - 32px);
+    }
+
+    .case-study-hero-copy > p {
+        font-size: 15px;
+    }
+
+    .case-study-outcome-section {
+        padding: 48px 0;
+    }
+
+    .case-study-outcome-card {
+        padding: 22px 18px;
+    }
+
+    .case-study-outcome-card > p {
+        font-size: 15px;
+    }
+
+    .case-study-cta {
+        padding: 22px 18px;
+    }
+
+    .case-study-cta a {
+        width: 100%;
+    }
+}

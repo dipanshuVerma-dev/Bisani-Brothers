@@ -34,7 +34,7 @@ export default function Navbar() {
             <header className="main-navbar">
                 <div className="navbar-container">
                     <a href="/" className="navbar-logo" aria-label="Bisani Brothers home">
-                        <img src="https://www.bisanibrothers.com/assets/images/logos.png" alt="Bisani Brothers Logo" />
+                        <img src="/images/bg/logos.png" alt="Bisani Brothers Logo" />
                     </a>
 
                     <nav className={`navbar-links ${menuOpen ? 'is-open' : ''}`} aria-label="Main navigation">

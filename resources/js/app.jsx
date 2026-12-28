@@ -15,6 +15,8 @@ import ContactSection from './components/ContactSection';
 import TrustSection from './components/TrustSection';
 import Footer from './components/Footer';
 import ServiceDetail from './components/ServiceDetail';
+import CaseStudyDetail from './components/CaseStudyDetail';
+import { caseStudies } from './data/caseStudies';
 import { services } from './data/services';
 import About from './components/About';
 import PartnerWithUs from './components/PartnerWithUs';
@@ -30,12 +32,27 @@ import '../css/responsive.css';
 function App() {
     const currentPath = window.location.pathname.replace(/^\/+|\/+$/g, '');
     const currentService = services.find((service) => service.slug === currentPath);
+    const caseStudySlug = currentPath.startsWith('case-studies/')
+        ? currentPath.slice('case-studies/'.length)
+        : null;
     const industrySlug = currentPath.startsWith('industries/')
         ? currentPath.slice('industries/'.length)
         : null;
 
     if (currentService) {
         return <ServiceDetail service={currentService} />;
+    }
+
+    if (caseStudySlug) {
+        const caseStudy = caseStudies.find((study) => study.slug === caseStudySlug);
+        return (
+            <>
+                <Navbar />
+                <CaseStudyDetail caseStudy={caseStudy} />
+                <TrustSection />
+                <Footer />
+            </>
+        );
     }
 
     if (currentPath === 'about') {
@@ -127,6 +144,17 @@ function App() {
     if (industrySlug) {
         return <IndustryPagesDetail slug={industrySlug} />;
     }
+
+    if (currentPath === 'industries') {
+    return (
+        <>
+            <Navbar />
+            <IndustriesPages />
+            <TrustSection />
+            <Footer />
+        </>
+    );
+}
 
     return (
         <>

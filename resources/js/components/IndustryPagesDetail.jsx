@@ -15,6 +15,8 @@ import Footer from './Footer';
 import TrustSection from './TrustSection';
 
 import '../../css/industry-pages-detail.css';
+import { caseStudies } from '../data/caseStudies';
+import RelatedSuccessStories from './common/RelatedSuccessStories';
 
 const industryDetails = {
     'fintech': {
@@ -358,7 +360,7 @@ const IndustryDetail = ({ slug }) => {
                 </section>
 
                 {/* SUCCESS STORIES */}
-                {industry.stories.length > 0 && (
+                {/* {industry.stories.length > 0 && (
                     <section className="industry-stories-section">
                         <div className="industry-detail-container">
 
@@ -383,7 +385,11 @@ const IndustryDetail = ({ slug }) => {
 
                         </div>
                     </section>
-                )}
+                )} */}
+
+                {/* RELATED SUCCESS STORIES */}
+
+                <RelatedSuccessStories industrySlug={slug} />
 
                 {/* CONTACT */}
                 <section

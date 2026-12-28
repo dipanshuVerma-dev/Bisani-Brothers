@@ -52,3 +52,7 @@ Route::get('/industriesPage', function () {
 Route::get('/industries/{slug}', function ($slug) {
     return view('app');
 });
+
+Route::get('/case-studies/{slug}', function () {
+    return view('welcome');
+});
