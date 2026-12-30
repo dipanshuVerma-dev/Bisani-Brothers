@@ -32,6 +32,7 @@ import CaseStudies from './components/CaseStudies';
 import Preloader from './components/Preloader';
 import Privacy from './components/Privacy';
 import Terms from './components/Terms';
+import FloatingContactWidget from './components/FloatingContactWidget';
 
 function App() {
     const currentPath = window.location.pathname.replace(/^\/+|\/+$/g, '');
@@ -175,7 +176,7 @@ function App() {
         return (
             <>
                 <Navbar />
-                <Privacy />w
+                <Privacy />
                 <TrustSection />
                 <Footer />
             </>
@@ -217,5 +218,6 @@ createRoot(document.getElementById('app')).render(
     <>
         <Preloader />
         <App />
+        <FloatingContactWidget />
     </>
 );

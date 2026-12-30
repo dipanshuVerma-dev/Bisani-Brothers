@@ -249,7 +249,7 @@ const Industries = () => {
                         </div>
 
                         <div className="industry-trust-actions">
-                            <a href="/services" className="industry-primary-btn">
+                            <a href="/sales-growth" className="industry-primary-btn">
                                 Explore Our Services
                                 <ArrowRight size={18} />
                             </a>

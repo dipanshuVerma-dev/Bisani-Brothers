@@ -121,15 +121,15 @@ export default function TrustSection() {
                 </div>
 
                 <div className="trust-links">
-                    <a href="#services">
+                    <a href="/sales-growth">
                         Explore our services <span><ArrowUpRight size={17} aria-hidden="true" /></span>
                     </a>
 
-                    <a href="#case-studies">
+                    <a href="/case-studies">
                         View case studies <span><ArrowUpRight size={17} aria-hidden="true" /></span>
                     </a>
 
-                    <a href="#contact">
+                    <a href="/contact">
                         Contact our team <span><ArrowUpRight size={17} aria-hidden="true" /></span>
                     </a>
                 </div>

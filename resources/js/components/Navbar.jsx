@@ -15,21 +15,84 @@ export default function Navbar() {
 
     return (
         <>
+
+            {/* TOP ANNOUNCEMENT BAR */}
+
             <div className="top-bar">
                 <div className="top-bar-content">
-                    <div className="top-bar-text" aria-label="Empowering Businesses with Smart, Scalable Solutions">
-                        <span>Empowering Businesses with Smart, Scalable Solutions</span>
-                        <Circle size={5} aria-hidden="true" />
-                        <span>Empowering Businesses with Smart, Scalable Solutions</span>
+
+                    <div className="top-bar-marquee">
+                        <div className="top-bar-text">
+
+                            <div className="top-bar-message">
+                                <span>
+                                    Empowering Businesses with Smart, Scalable Solutions
+                                </span>
+                                <Circle size={6} aria-hidden="true" />
+                            </div>
+
+                            <div className="top-bar-message" aria-hidden="true">
+                                <span>
+                                    Empowering Businesses with Smart, Scalable Solutions
+                                </span>
+                                <Circle size={6} aria-hidden="true" />
+                            </div>
+
+                            <div className="top-bar-message" aria-hidden="true">
+                                <span>
+                                    Empowering Businesses with Smart, Scalable Solutions
+                                </span>
+                                <Circle size={6} aria-hidden="true" />
+                            </div>
+
+                        </div>
                     </div>
+
+                    {/* SOCIAL MEDIA ICONS */}
+
                     <div className="social-links">
-                        <a href="https://www.facebook.com/profile.php?id=61582749106777" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><FaFacebookF /></a>
-                        <a href="https://www.instagram.com/bisanibrothers/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><FaInstagram /></a>
-                        <a href="https://www.linkedin.com/company/bisani-brothers/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><FaLinkedinIn /></a>
-                        <a href="https://www.youtube.com/@bisanibrothers" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><FaYoutube /></a>
+
+                        <a
+                            href="https://www.facebook.com/profile.php?id=61582749106777"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Facebook"
+                        >
+                            <FaFacebookF />
+                        </a>
+
+                        <a
+                            href="https://www.instagram.com/bisanibrothers/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram"
+                        >
+                            <FaInstagram />
+                        </a>
+
+                        <a
+                            href="https://www.linkedin.com/company/bisani-brothers/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn"
+                        >
+                            <FaLinkedinIn />
+                        </a>
+
+                        <a
+                            href="https://www.youtube.com/@bisanibrothers"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="YouTube"
+                        >
+                            <FaYoutube />
+                        </a>
+
                     </div>
+
                 </div>
             </div>
+
             <header className="main-navbar">
                 <div className="navbar-container">
                     <a href="/" className="navbar-logo" aria-label="Bisani Brothers home">

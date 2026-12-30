@@ -28,7 +28,7 @@ export default function ServiceDetail({ service }) {
                             <p>{service.description}</p>
                             <a
                                 className="service-know-more"
-                 f               href="#contact-form"
+                                href="#contact-form"
                                 onClick={(e) => {
                                     e.preventDefault();
 

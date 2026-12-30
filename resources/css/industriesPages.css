@@ -23,17 +23,15 @@
     align-items: center;
     text-align: center;
     justify-content: center;
-    background:
-        linear-gradient(110deg, rgba(9, 30, 58, .91), rgba(20, 62, 108, .76)),
-        url('/images/bg/Careers_page.webp') center/cover no-repeat;
+    background: linear-gradient(110deg, rgb(53 69 91 / 91%), rgb(55 85 118 / 76%)), url(/images/bg/Careers_page.webp) center / cover no-repeat;
 }
 
 .industries-hero-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(135deg,
+    /* background: linear-gradient(135deg,
             rgba(28, 63, 117, .22),
-            rgba(47, 194, 223, .08));
+            rgba(47, 194, 223, .08)); */
 }
 
 .industries-hero-content {

@@ -213,7 +213,7 @@ function WhyWorkWithUs() {
                             processes, and on-ground execution that delivers consistent outcomes.
                         </p>
 
-                        <a href="/contact-us" className="why-primary-btn">
+                        <a href="/contact" className="why-primary-btn">
                             Talk to Our Team
                             <ArrowRight size={15} />
                         </a>
