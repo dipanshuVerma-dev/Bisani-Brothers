@@ -413,20 +413,28 @@
 ========================================= */
 
 .contact-faq-section {
-    padding: 85px 0;
+    padding: 50px 0;
     background: #f5f9fc;
 }
 
+.contact-faq-grid {
+    display: grid;
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+    gap: clamp(36px, 5vw, 72px);
+    align-items: center;
+}
+
 .contact-centered-heading {
-    max-width: 750px;
-    margin: 0 auto 45px;
-    text-align: center;
+    max-width: 480px;
+    margin: 0;
+    text-align: left;
 }
 
 .contact-centered-heading h2 {
     margin: 0 0 13px;
     color: #173b68;
-    font-size: 37px;
+    font-size: clamp(34px, 3.2vw, 44px);
+    line-height: 1.2;
     font-weight: 700;
 }
 
@@ -453,8 +461,9 @@
 }
 
 .contact-faq-list {
-    max-width: 900px;
-    margin: 0 auto;
+    min-width: 0;
+    padding-left: 30px;
+    border-left: 3px solid #2fc2df;
 }
 
 .contact-faq-item {
@@ -657,6 +666,23 @@
 
     .contact-faq-section {
         padding: 65px 0;
+    }
+
+    .contact-faq-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-centered-heading {
+        max-width: 600px;
+    }
+
+    .contact-centered-heading h2 {
+        font-size: 34px;
+    }
+
+    .contact-faq-list {
+        padding-left: 20px;
     }
 
     .contact-faq-item {

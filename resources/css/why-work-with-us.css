@@ -172,23 +172,62 @@
 ========================================= */
 
 .why-intro {
-    padding: 100px 0;
+    padding: 92px 0;
     background: #fff;
 }
 
+.why-intro-grid {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: clamp(42px, 6vw, 88px);
+    align-items: center;
+}
+
+.why-intro-heading {
+    min-width: 0;
+}
+
 .why-intro-content {
-    max-width: 900px;
-    margin: 0 auto;
-    text-align: center;
+    min-width: 0;
+    padding-left: 34px;
+    border-left: 3px solid #2fc2df;
 }
 
 .why-intro-content h2 {
-    margin-bottom: 25px;
+    margin-bottom: 18px;
     font-size: clamp(32px, 3.5vw, 43px);
 }
 
+.why-intro-heading h2 {
+    margin: 0;
+    color: #1c3f75;
+    font-size: clamp(34px, 3.3vw, 46px);
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -.7px;
+}
+
+.why-intro-heading h2 span {
+    display: block;
+    color: #2fc2df;
+}
+
+.why-intro-heading .why-subtitle {
+    margin-bottom: 26px;
+}
+
+.why-intro-heading-line {
+    width: 75px;
+    height: 4px;
+    margin-top: 28px;
+    border-radius: 5px;
+    background: #2fc2df;
+}
+
 .why-intro-content p {
-    margin: 0 auto 18px;
+    margin: 0 0 18px;
+    font-size: 16px;
+    line-height: 1.9;
 }
 
 .why-intro-content p:last-child {
@@ -704,8 +743,25 @@
         padding: 65px 0;
     }
 
-    .why-intro-content h2 {
-        font-size: 30px;
+    .why-intro-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .why-intro-heading h2 {
+        font-size: clamp(32px, 7vw, 40px);
+    }
+
+    .why-intro-heading .why-subtitle {
+        margin-bottom: 16px;
+    }
+
+    .why-intro-heading-line {
+        margin-top: 20px;
+    }
+
+    .why-intro-content {
+        padding-left: 20px;
     }
 
     .why-hero {
@@ -791,8 +847,8 @@
         font-size: 25px;
     }
 
-    .why-intro-content h2 {
-        font-size: 26px;
+    .why-intro-heading h2 {
+        font-size: 30px;
     }
 
     .why-challenge-grid,

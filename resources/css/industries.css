@@ -52,6 +52,8 @@
 .industries-section .industries-slider {
     width: 100%;
     overflow: hidden;
+    padding: 8px 0;
+    margin: -8px 0;
 }
 
 .industries-section .industries-track {
@@ -115,12 +117,8 @@
     }
 
     to {
-        transform: translateX(-50%);
+        transform: translateX(-25%);
     }
-}
-
-.industries-section .industries-slider:hover .industries-track {
-    animation-play-state: paused;
 }
 
 /* Footer */

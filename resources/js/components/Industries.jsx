@@ -35,8 +35,8 @@ function Industries() {
             <div className="industries-slider">
                 <div className="industries-track">
 
-                    {[1, 2].map((group) => (
-                        <div className="industries-group" key={group}>
+                    {[1, 2, 3, 4].map((group) => (
+                        <div className="industries-group" key={group} aria-hidden={group !== 1}>
 
                             {industries.map((industry) => {
                                 const Icon = industry.icon;

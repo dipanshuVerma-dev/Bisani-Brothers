@@ -295,47 +295,33 @@ function Contact() {
 
             {/* FAQ SECTION */}
             <section className="contact-faq-section">
-
                 <div className="contact-container">
+                    <div className="contact-faq-grid">
+                        <div className="contact-centered-heading">
+                            <span className="contact-eyebrow">FAQ</span>
+                            <h2>Frequently Asked Questions</h2>
+                            <p>
+                                Find answers to some common questions about
+                                our services and operations.
+                            </p>
+                            <a href="/faqs" className="contact-faq-link">
+                                View all FAQs <ArrowRight size={15} />
+                            </a>
+                        </div>
 
-                    <div className="contact-centered-heading">
-
-                        <span className="contact-eyebrow">
-                            FAQ
-                        </span>
-
-                        <h2>Frequently Asked Questions</h2>
-
-                        <p>
-                            Find answers to some common questions about
-                            our services and operations.
-                        </p>
-
-                        <a href="/faqs" className="contact-faq-link">
-                            View all FAQs <ArrowRight size={15} />
-                        </a>
-
+                        <div className="contact-faq-list">
+                            {faqs.map((faq, index) => (
+                                <details className="contact-faq-item" key={index}>
+                                    <summary>
+                                        {faq.question}
+                                        <span>+</span>
+                                    </summary>
+                                    <p>{faq.answer}</p>
+                                </details>
+                            ))}
+                        </div>
                     </div>
-
-                    <div className="contact-faq-list">
-
-                        {faqs.map((faq, index) => (
-                            <details className="contact-faq-item" key={index}>
-
-                                <summary>
-                                    {faq.question}
-                                    <span>+</span>
-                                </summary>
-
-                                <p>{faq.answer}</p>
-
-                            </details>
-                        ))}
-
-                    </div>
-
                 </div>
-
             </section>
 
             {/* QUICK CONTACT CTA */}

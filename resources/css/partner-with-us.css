@@ -371,7 +371,7 @@
 .partner-quote-mark {
     height: 45px;
     color: #2fc2df;
-    font-family: Georgia, serif;
+    font-family: inherit;
     font-size: 65px;
     line-height: 1;
 }

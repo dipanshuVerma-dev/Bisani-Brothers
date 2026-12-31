@@ -225,26 +225,31 @@ function WhyWorkWithUs() {
             {/* Introduction Section */}
             <section className="why-intro why-section">
                 <div className="why-container">
+                    <div className="why-intro-grid">
+                        <div className="why-intro-heading">
+                            <span className="why-subtitle">WHY CHOOSE US</span>
+                            <h2>
+                                Scaling is limited by
+                                <span>Execution.</span>
+                            </h2>
+                            <div className="why-intro-heading-line" aria-hidden="true" />
+                        </div>
 
-                    <div className="why-intro-content">
-                        <span className="why-subtitle">WHY CHOOSE US</span>
+                        <div className="why-intro-content">
+                            <p>
+                                Scaling a business is rarely limited by ideas — it's limited by
+                                execution. As businesses expand across regions, products, and
+                                customer segments, managing sales, people, and on-ground
+                                operations becomes increasingly complex.
+                            </p>
 
-                        <h2>Scaling is limited by Execution.</h2>
-
-                        <p>
-                            Scaling a business is rarely limited by ideas — it's limited by
-                            execution. As businesses expand across regions, products, and
-                            customer segments, managing sales, people, and on-ground
-                            operations becomes increasingly complex.
-                        </p>
-
-                        <p>
-                            At Bisani Brothers, we partner with organizations to take
-                            ownership of execution — helping them focus on growth while
-                            we manage the teams, processes, and delivery required to get there.
-                        </p>
+                            <p>
+                                At Bisani Brothers, we partner with organizations to take
+                                ownership of execution — helping them focus on growth while
+                                we manage the teams, processes, and delivery required to get there.
+                            </p>
+                        </div>
                     </div>
-
                 </div>
             </section>
 

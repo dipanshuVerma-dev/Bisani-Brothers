@@ -45,6 +45,20 @@ export default function Navbar() {
                                 <Circle size={6} aria-hidden="true" />
                             </div>
 
+                            <div className="top-bar-message" aria-hidden="true">
+                                <span>
+                                    Empowering Businesses with Smart, Scalable Solutions
+                                </span>
+                                <Circle size={6} aria-hidden="true" />
+                            </div>
+
+                            <div className="top-bar-message" aria-hidden="true">
+                                <span>
+                                    Empowering Businesses with Smart, Scalable Solutions
+                                </span>
+                                <Circle size={6} aria-hidden="true" />
+                            </div>
+
                         </div>
                     </div>
 

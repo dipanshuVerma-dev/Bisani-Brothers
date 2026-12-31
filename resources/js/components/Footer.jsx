@@ -1,4 +1,3 @@
-
 import React, { useEffect, useRef, useState } from 'react';
 import '../../css/Footer.css';
 
@@ -8,8 +7,7 @@ import {
     FaInstagram,
     FaYoutube
 } from 'react-icons/fa';
-
-
+import { Mail, MapPin, Phone } from 'lucide-react';
 
 export default function Footer() {
     const footerRef = useRef(null);
@@ -26,119 +24,67 @@ export default function Footer() {
             { threshold: 0.1 }
         );
 
-        if (footerRef.current) {
-            observer.observe(footerRef.current);
-        }
-
+        if (footerRef.current) observer.observe(footerRef.current);
         return () => observer.disconnect();
     }, []);
 
     return (
-        <footer
-            className={`main-footer ${visible ? 'footer-visible' : ''}`}
-            ref={footerRef}
-        >
+        <footer className={`main-footer ${visible ? 'footer-visible' : ''}`} ref={footerRef}>
             <div className="footer-container">
-
-                <div className="footer-top">
-
+                <div className="footer-main">
                     <div className="footer-about">
-                        <h2>Bisani Brothers Private Limited</h2>
-
+                        <a className="footer-brand" href="/" aria-label="Bisani Brothers home">
+                            <img src="/images/bg/logos.png" alt="Bisani Brothers" />
+                            <h1>Bisani Brothers</h1>
+                        </a>
                         <p>
-                            We partner with businesses to enable scalable growth
-                            through execution, strong teams, and operational
-                            excellence. We work as an extended arm to support
-                            expansion, market reach, and performance, helping
-                            organisations move faster, execute better, and grow
-                            sustainably.
+                            Your on-ground growth partner for sales, staffing, field operations,
+                            and brand activation across India.
                         </p>
-
-                        <div className="footer-socials">
-
-                            {/* Facebook */}
-                            <a href="https://www.facebook.com/profile.php?id=61582749106777"
-                                target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-                                <FaFacebookF />
-                            </a>
-
-                            {/* Instagram */}
-                            <a href="https://www.instagram.com/bisanibrothers/"
-                                target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                                <FaInstagram />
-                            </a>
-
-                            {/* LinkedIn */}
-                            <a href="https://www.linkedin.com/company/bisani-brothers/"
-                                target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                                <FaLinkedinIn />
-                            </a>
-
-                            {/* YouTube */}
-                            <a href="https://www.youtube.com/@bisanibrothers"
-                                target="_blank" rel="noopener noreferrer" aria-label="YouTube">
-                                <FaYoutube />
-                            </a>
-
+                        <div className="footer-socials" aria-label="Social media">
+                            <a href="https://www.facebook.com/profile.php?id=61582749106777" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><FaFacebookF /></a>
+                            <a href="https://www.instagram.com/bisanibrothers/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><FaInstagram /></a>
+                            <a href="https://www.linkedin.com/company/bisani-brothers/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><FaLinkedinIn /></a>
+                            <a href="https://www.youtube.com/@bisanibrothers" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><FaYoutube /></a>
                         </div>
                     </div>
 
-                    <div className="footer-links">
-                        <h3>COMPANY</h3>
-                        <a href="/about">About Us</a>
-                        <a href="/case-studies">Case Studies</a>
+                    <nav className="footer-links" aria-label="Company links">
+                        <h3>Company</h3>
+                        <a href="/about">About us</a>
+                        <a href="/case-studies">Case studies</a>
                         <a href="/industriesPage">Industries</a>
                         <a href="/careers">Careers</a>
-                        <a href="/blog">Blog & Insights</a>
+                        <a href="/blog">Blog &amp; insights</a>
                         <a href="/faqs">FAQs</a>
-                        <a href="/contact">Contact Us</a>
-                        <a
-                            href="https://skill-art.org/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                        >
-                            CSR
-                        </a>
+                        <a href="https://skill-art.org/" target="_blank" rel="noopener noreferrer">CSR</a>
+                    </nav>
+
+                    <nav className="footer-links" aria-label="Solutions">
+                        <h3>Solutions</h3>
+                        <a href="/sales-growth">Sales &amp; growth</a>
+                        <a href="/survey-market-research">Survey &amp; market research</a>
+                        <a href="/staffing-solutions">Staffing solutions</a>
+                        <a href="/btl-atl">BTL &amp; ATL activations</a>
+                        <a href="/lending-collection">Lending &amp; collection</a>
+                        <a href="/ev-infrastructure">EV infrastructure support</a>
+                    </nav>
+
+                    <div className="footer-contact">
+                        <h3>Get in touch</h3>
+                        <a href="tel:+915224530208"><Phone size={17} aria-hidden="true" /><span>+91-522-4530208</span></a>
+                        <a href="mailto:contact@bisanibrother.com"><Mail size={17} aria-hidden="true" /><span>contact@bisanibrother.com</span></a>
+                        <div><MapPin size={17} aria-hidden="true" /><span>Lucknow, Mumbai &amp; Gurugram</span></div>
                     </div>
-
-                    <div className="footer-links">
-                        <h3>SOLUTIONS</h3>
-                        <a href="/sales-growth">Sales & Growth Solution</a>
-                        <a href="/survey-market-research">Survey & Market Research</a>
-                        <a href="/staffing-solutions">Staffing Solutions</a>
-                        <a href="/btl-atl">BTL & ATL Activations</a>
-                        <a href="/lending-collection">Lending & Collection</a>
-                        <a href="/ev-infrastructure">EV Infrastructure Support</a>
-                    </div>
-
-                </div>
-
-                <div className="footer-newsletter">
-                    <h3>Get Business Insights</h3>
-                    <p>
-                        FinTech, staffing & execution trends — straight to your inbox.
-                    </p>
-
-                    <form onSubmit={(e) => e.preventDefault()}>
-                        <input
-                            type="email"
-                            placeholder="Your work email"
-                            required
-                        />
-                        <button type="submit">Subscribe</button>
-                    </form>
                 </div>
 
                 <div className="footer-bottom">
-                    <p>© 2026 Bisani Brothers. All Rights Reserved.</p>
-
-                    <div>
-                        <a href="/privacy">Privacy Policy</a>
-                        <span></span>
-                        <a href="/terms">Terms of Service</a>
-                    </div>
+                    <p>© {new Date().getFullYear()} Bisani Brothers. All rights reserved.</p>
+                    <nav aria-label="Legal links">
+                        <a href="/privacy">Privacy policy</a>
+                        <a href="/terms">Terms of service</a>
+                    </nav>
                 </div>
-
             </div>
         </footer>
     );

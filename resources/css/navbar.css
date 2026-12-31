@@ -26,6 +26,7 @@
     min-width: 0;
     height: 100%;
     overflow: hidden;
+    clip-path: inset(0 0 0 40px);
 
     display: flex;
     align-items: center;
@@ -77,7 +78,7 @@
     }
 
     100% {
-        transform: translateX(-33.3333%);
+        transform: translateX(-20%);
     }
 }
 

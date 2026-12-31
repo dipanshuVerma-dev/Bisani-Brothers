@@ -1,5 +1,5 @@
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import { createRoot } from 'react-dom/client';
 
 import Navbar from './components/Navbar';
@@ -35,6 +35,27 @@ import Terms from './components/Terms';
 import FloatingContactWidget from './components/FloatingContactWidget';
 
 function App() {
+    useEffect(() => {
+        if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+        const motionTargets = document.querySelectorAll('#app section, #app footer');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('motion-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.08, rootMargin: '0px 0px -35px 0px' });
+
+        motionTargets.forEach((element) => {
+            element.classList.add('motion-reveal');
+            observer.observe(element);
+        });
+
+        return () => observer.disconnect();
+    }, []);
+
     const currentPath = window.location.pathname.replace(/^\/+|\/+$/g, '');
     const currentService = services.find((service) => service.slug === currentPath);
     const caseStudySlug = currentPath.startsWith('case-studies/')
