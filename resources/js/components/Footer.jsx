@@ -35,7 +35,7 @@ export default function Footer() {
                     <div className="footer-about">
                         <a className="footer-brand" href="/" aria-label="Bisani Brothers home">
                             <img src="/images/bg/logos.png" alt="Bisani Brothers" />
-                            <h1>Bisani Brothers</h1>
+                            <h1>Bisani Brothers pvt. Ltd.</h1>
                         </a>
                         <p>
                             Your on-ground growth partner for sales, staffing, field operations,

@@ -63,6 +63,10 @@
     will-change: transform;
 }
 
+.industries-section .industries-slider:hover .industries-track {
+    animation-play-state: paused;
+}
+
 .industries-section .industries-group {
     display: flex;
     align-items: center;
